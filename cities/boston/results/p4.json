@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:45:46-05:00",
+ "generated_at": "2026-12-08T07:34:52-05:00",
  "party": 4,
  "city": "boston",
  "window": {
@@ -122,15 +122,15 @@
     "2026-12-13": "ok",
     "2026-12-14": "ok"
    },
-   "checked_at": "2026-12-08T02:33:35-05:00",
+   "checked_at": "2026-12-08T06:39:14-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:33:35-05:00",
-    "2026-12-09": "2026-12-08T02:33:35-05:00",
-    "2026-12-10": "2026-12-08T02:33:35-05:00",
-    "2026-12-11": "2026-12-08T02:33:35-05:00",
-    "2026-12-12": "2026-12-08T02:33:35-05:00",
-    "2026-12-13": "2026-12-08T02:33:35-05:00",
-    "2026-12-14": "2026-12-08T02:33:35-05:00"
+    "2026-12-08": "2026-12-08T06:39:14-05:00",
+    "2026-12-09": "2026-12-08T06:39:14-05:00",
+    "2026-12-10": "2026-12-08T06:39:14-05:00",
+    "2026-12-11": "2026-12-08T06:39:14-05:00",
+    "2026-12-12": "2026-12-08T06:39:14-05:00",
+    "2026-12-13": "2026-12-08T06:39:14-05:00",
+    "2026-12-14": "2026-12-08T06:39:14-05:00"
    }
   },
   {
@@ -176,15 +176,15 @@
     "2026-12-13": "sold-out",
     "2026-12-14": "sold-out"
    },
-   "checked_at": "2026-12-08T02:33:38-05:00",
+   "checked_at": "2026-12-08T06:39:18-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:33:38-05:00",
-    "2026-12-09": "2026-12-08T02:33:38-05:00",
-    "2026-12-10": "2026-12-08T02:33:38-05:00",
-    "2026-12-11": "2026-12-08T02:33:38-05:00",
-    "2026-12-12": "2026-12-08T02:33:38-05:00",
-    "2026-12-13": "2026-12-08T02:33:38-05:00",
-    "2026-12-14": "2026-12-08T02:33:38-05:00"
+    "2026-12-08": "2026-12-08T06:39:18-05:00",
+    "2026-12-09": "2026-12-08T06:39:18-05:00",
+    "2026-12-10": "2026-12-08T06:39:18-05:00",
+    "2026-12-11": "2026-12-08T06:39:18-05:00",
+    "2026-12-12": "2026-12-08T06:39:18-05:00",
+    "2026-12-13": "2026-12-08T06:39:18-05:00",
+    "2026-12-14": "2026-12-08T06:39:18-05:00"
    }
   },
   {
@@ -214,14 +214,14 @@
    },
    "status": {
     "2026-12-08": "ok",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:36:50-05:00",
+   "checked_at": "2026-12-08T07:34:52-05:00",
    "good_at": {
     "2026-12-08": "2026-12-02T07:20:44-05:00"
    },
@@ -251,15 +251,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:37:19-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Field & Vine",
@@ -324,17 +324,21 @@
    },
    "day_notes": {
     "2026-12-13": "closed",
-    "2026-12-14": "closed"
+    "2026-12-14": "closed",
+    "2026-12-09": "stale: last good check 12-08 02:33",
+    "2026-12-10": "stale: last good check 12-08 02:33",
+    "2026-12-11": "stale: last good check 12-08 02:33",
+    "2026-12-12": "stale: last good check 12-08 02:33"
    },
-   "checked_at": "2026-12-08T02:33:49-05:00",
+   "checked_at": "2026-12-08T07:29:13-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:33:49-05:00",
+    "2026-12-08": "2026-12-08T07:29:13-05:00",
     "2026-12-09": "2026-12-08T02:33:49-05:00",
     "2026-12-10": "2026-12-08T02:33:49-05:00",
     "2026-12-11": "2026-12-08T02:33:49-05:00",
     "2026-12-12": "2026-12-08T02:33:49-05:00",
-    "2026-12-13": "2026-12-08T02:33:49-05:00",
-    "2026-12-14": "2026-12-08T02:33:49-05:00"
+    "2026-12-13": "2026-12-08T07:29:13-05:00",
+    "2026-12-14": "2026-12-08T07:29:13-05:00"
    }
   },
   {
@@ -359,15 +363,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:37:45-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Neptune Oyster",
@@ -400,7 +404,7 @@
     "2026-12-14": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-08T02:36:25-05:00"
+   "checked_at": "2026-12-08T07:33:10-05:00"
   },
   {
    "name": "O Ya",
@@ -424,15 +428,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-09": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-10": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-11": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-12": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-13": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-14": "error:RuntimeError:profile page HTTP 404 (OpenTable)"
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:37:51-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Tonino",
@@ -464,24 +468,20 @@
     "2026-12-13": "none",
     "2026-12-14": "none"
    },
-   "day_notes": {
-    "2026-12-08": "closed",
-    "2026-12-09": "closed",
-    "2026-12-10": "sold-out",
-    "2026-12-11": "sold-out",
-    "2026-12-12": "closed",
-    "2026-12-13": "sold-out",
-    "2026-12-14": "sold-out"
-   },
-   "checked_at": "2026-12-08T02:33:51-05:00",
+   "checked_at": "2026-12-08T07:30:02-05:00",
    "good_at": {
     "2026-12-08": "2026-12-08T02:33:51-05:00",
     "2026-12-09": "2026-12-08T02:33:51-05:00",
     "2026-12-10": "2026-12-08T02:33:51-05:00",
-    "2026-12-11": "2026-12-08T02:33:51-05:00",
-    "2026-12-12": "2026-12-08T02:33:51-05:00",
-    "2026-12-13": "2026-12-08T02:33:51-05:00",
-    "2026-12-14": "2026-12-08T02:33:51-05:00"
+    "2026-12-11": "2026-12-08T07:30:02-05:00",
+    "2026-12-12": "2026-12-08T07:30:02-05:00",
+    "2026-12-13": "2026-12-08T07:30:02-05:00",
+    "2026-12-14": "2026-12-08T07:30:02-05:00"
+   },
+   "day_notes": {
+    "2026-12-08": "stale: last good check 12-08 02:33",
+    "2026-12-09": "stale: last good check 12-08 02:33",
+    "2026-12-10": "stale: last good check 12-08 02:33"
    }
   },
   {
@@ -506,15 +506,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:38:21-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "311 Omakase",
@@ -546,16 +546,7 @@
     "2026-12-13": "none",
     "2026-12-14": "none"
    },
-   "day_notes": {
-    "2026-12-08": "not on calendar",
-    "2026-12-09": "not on calendar",
-    "2026-12-10": "not on calendar",
-    "2026-12-11": "not on calendar",
-    "2026-12-12": "not on calendar",
-    "2026-12-13": "not on calendar",
-    "2026-12-14": "not on calendar"
-   },
-   "checked_at": "2026-12-08T02:38:33-05:00",
+   "checked_at": "2026-12-08T07:34:52-05:00",
    "good_at": {
     "2026-12-08": "2026-12-08T02:38:33-05:00",
     "2026-12-09": "2026-12-08T02:38:33-05:00",
@@ -564,6 +555,15 @@
     "2026-12-12": "2026-12-08T02:38:33-05:00",
     "2026-12-13": "2026-12-08T02:38:33-05:00",
     "2026-12-14": "2026-12-08T02:38:33-05:00"
+   },
+   "day_notes": {
+    "2026-12-08": "stale: last good check 12-08 02:38",
+    "2026-12-09": "stale: last good check 12-08 02:38",
+    "2026-12-10": "stale: last good check 12-08 02:38",
+    "2026-12-11": "stale: last good check 12-08 02:38",
+    "2026-12-12": "stale: last good check 12-08 02:38",
+    "2026-12-13": "stale: last good check 12-08 02:38",
+    "2026-12-14": "stale: last good check 12-08 02:38"
    }
   },
   {
@@ -641,15 +641,15 @@
     "2026-12-12": "sold-out",
     "2026-12-13": "sold-out"
    },
-   "checked_at": "2026-12-08T02:34:02-05:00",
+   "checked_at": "2026-12-08T07:30:11-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:34:02-05:00",
-    "2026-12-09": "2026-12-08T02:34:02-05:00",
-    "2026-12-10": "2026-12-08T02:34:02-05:00",
-    "2026-12-11": "2026-12-08T02:34:02-05:00",
-    "2026-12-12": "2026-12-08T02:34:02-05:00",
-    "2026-12-13": "2026-12-08T02:34:02-05:00",
-    "2026-12-14": "2026-12-08T02:34:02-05:00"
+    "2026-12-08": "2026-12-08T07:30:11-05:00",
+    "2026-12-09": "2026-12-08T07:30:11-05:00",
+    "2026-12-10": "2026-12-08T07:30:11-05:00",
+    "2026-12-11": "2026-12-08T07:30:11-05:00",
+    "2026-12-12": "2026-12-08T07:30:11-05:00",
+    "2026-12-13": "2026-12-08T07:30:11-05:00",
+    "2026-12-14": "2026-12-08T07:30:11-05:00"
    }
   },
   {
@@ -674,15 +674,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:38:54-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Pammy's",
@@ -706,15 +706,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:39:22-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Mo\u00ebca",
@@ -738,15 +738,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:39:53-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Lenox Sophia",
@@ -807,15 +807,15 @@
     "2026-12-13": "closed",
     "2026-12-14": "closed"
    },
-   "checked_at": "2026-12-08T02:34:08-05:00",
+   "checked_at": "2026-12-08T07:30:17-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:34:08-05:00",
-    "2026-12-09": "2026-12-08T02:34:08-05:00",
-    "2026-12-10": "2026-12-08T02:34:08-05:00",
-    "2026-12-11": "2026-12-08T02:34:08-05:00",
-    "2026-12-12": "2026-12-08T02:34:08-05:00",
-    "2026-12-13": "2026-12-08T02:34:08-05:00",
-    "2026-12-14": "2026-12-08T02:34:08-05:00"
+    "2026-12-08": "2026-12-08T07:30:17-05:00",
+    "2026-12-09": "2026-12-08T07:30:17-05:00",
+    "2026-12-10": "2026-12-08T07:30:17-05:00",
+    "2026-12-11": "2026-12-08T07:30:17-05:00",
+    "2026-12-12": "2026-12-08T07:30:17-05:00",
+    "2026-12-13": "2026-12-08T07:30:17-05:00",
+    "2026-12-14": "2026-12-08T07:30:17-05:00"
    }
   },
   {
@@ -909,15 +909,15 @@
     "2026-12-13": "closed",
     "2026-12-14": "closed"
    },
-   "checked_at": "2026-12-08T02:34:18-05:00",
+   "checked_at": "2026-12-08T07:30:26-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:34:18-05:00",
-    "2026-12-09": "2026-12-08T02:34:18-05:00",
-    "2026-12-10": "2026-12-08T02:34:18-05:00",
-    "2026-12-11": "2026-12-08T02:34:18-05:00",
-    "2026-12-12": "2026-12-08T02:34:18-05:00",
-    "2026-12-13": "2026-12-08T02:34:18-05:00",
-    "2026-12-14": "2026-12-08T02:34:18-05:00"
+    "2026-12-08": "2026-12-08T07:30:26-05:00",
+    "2026-12-09": "2026-12-08T07:30:26-05:00",
+    "2026-12-10": "2026-12-08T07:30:26-05:00",
+    "2026-12-11": "2026-12-08T07:30:26-05:00",
+    "2026-12-12": "2026-12-08T07:30:26-05:00",
+    "2026-12-13": "2026-12-08T07:30:26-05:00",
+    "2026-12-14": "2026-12-08T07:30:26-05:00"
    }
   },
   {
@@ -951,7 +951,7 @@
     "2026-12-14": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-08T02:36:25-05:00"
+   "checked_at": "2026-12-08T07:33:10-05:00"
   },
   {
    "name": "Bar Vlaha",
@@ -975,15 +975,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:40:19-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Wa Shin",
@@ -1024,15 +1024,15 @@
     "2026-12-13": "closed",
     "2026-12-14": "sold-out"
    },
-   "checked_at": "2026-12-08T02:34:20-05:00",
+   "checked_at": "2026-12-08T07:30:28-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:34:20-05:00",
-    "2026-12-09": "2026-12-08T02:34:20-05:00",
-    "2026-12-10": "2026-12-08T02:34:20-05:00",
-    "2026-12-11": "2026-12-08T02:34:20-05:00",
-    "2026-12-12": "2026-12-08T02:34:20-05:00",
-    "2026-12-13": "2026-12-08T02:34:20-05:00",
-    "2026-12-14": "2026-12-08T02:34:20-05:00"
+    "2026-12-08": "2026-12-08T07:30:28-05:00",
+    "2026-12-09": "2026-12-08T07:30:28-05:00",
+    "2026-12-10": "2026-12-08T07:30:28-05:00",
+    "2026-12-11": "2026-12-08T07:30:28-05:00",
+    "2026-12-12": "2026-12-08T07:30:28-05:00",
+    "2026-12-13": "2026-12-08T07:30:28-05:00",
+    "2026-12-14": "2026-12-08T07:30:28-05:00"
    }
   },
   {
@@ -1057,15 +1057,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:40:46-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Celeste",
@@ -1089,15 +1089,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:41:16-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Jahunger",
@@ -1130,7 +1130,7 @@
     "2026-12-14": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-08T02:36:25-05:00"
+   "checked_at": "2026-12-08T07:33:10-05:00"
   },
   {
    "name": "Sumiao Hunan Kitchen",
@@ -1220,15 +1220,15 @@
    "day_notes": {
     "2026-12-14": "closed"
    },
-   "checked_at": "2026-12-08T02:34:34-05:00",
+   "checked_at": "2026-12-08T07:30:50-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:34:34-05:00",
-    "2026-12-09": "2026-12-08T02:34:34-05:00",
-    "2026-12-10": "2026-12-08T02:34:34-05:00",
-    "2026-12-11": "2026-12-08T02:34:34-05:00",
-    "2026-12-12": "2026-12-08T02:34:34-05:00",
-    "2026-12-13": "2026-12-08T02:34:34-05:00",
-    "2026-12-14": "2026-12-08T02:34:34-05:00"
+    "2026-12-08": "2026-12-08T07:30:50-05:00",
+    "2026-12-09": "2026-12-08T07:30:50-05:00",
+    "2026-12-10": "2026-12-08T07:30:50-05:00",
+    "2026-12-11": "2026-12-08T07:30:50-05:00",
+    "2026-12-12": "2026-12-08T07:30:50-05:00",
+    "2026-12-13": "2026-12-08T07:30:50-05:00",
+    "2026-12-14": "2026-12-08T07:30:50-05:00"
    }
   },
   {
@@ -1253,15 +1253,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-09": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-10": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-11": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-12": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-13": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-14": "error:RuntimeError:profile page HTTP 404 (OpenTable)"
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:41:25-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Fallow Kin",
@@ -1315,7 +1315,6 @@
     "2026-12-11": [
      "5:00 PM",
      "5:15 PM",
-     "5:30 PM",
      "8:00 PM",
      "8:15 PM",
      "8:30 PM",
@@ -1375,15 +1374,15 @@
    "day_notes": {
     "2026-12-08": "closed"
    },
-   "checked_at": "2026-12-08T02:34:49-05:00",
+   "checked_at": "2026-12-08T07:31:05-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:34:49-05:00",
-    "2026-12-09": "2026-12-08T02:34:49-05:00",
-    "2026-12-10": "2026-12-08T02:34:49-05:00",
-    "2026-12-11": "2026-12-08T02:34:49-05:00",
-    "2026-12-12": "2026-12-08T02:34:49-05:00",
-    "2026-12-13": "2026-12-08T02:34:49-05:00",
-    "2026-12-14": "2026-12-08T02:34:49-05:00"
+    "2026-12-08": "2026-12-08T07:31:05-05:00",
+    "2026-12-09": "2026-12-08T07:31:05-05:00",
+    "2026-12-10": "2026-12-08T07:31:05-05:00",
+    "2026-12-11": "2026-12-08T07:31:05-05:00",
+    "2026-12-12": "2026-12-08T07:31:05-05:00",
+    "2026-12-13": "2026-12-08T07:31:05-05:00",
+    "2026-12-14": "2026-12-08T07:31:05-05:00"
    }
   },
   {
@@ -1408,15 +1407,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:41:52-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Puritan & Company",
@@ -1440,15 +1439,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:42:22-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Somaek",
@@ -1562,15 +1561,15 @@
    "day_notes": {
     "2026-12-13": "closed"
    },
-   "checked_at": "2026-12-08T02:35:04-05:00",
+   "checked_at": "2026-12-08T07:31:22-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:35:04-05:00",
-    "2026-12-09": "2026-12-08T02:35:04-05:00",
-    "2026-12-10": "2026-12-08T02:35:04-05:00",
-    "2026-12-11": "2026-12-08T02:35:04-05:00",
-    "2026-12-12": "2026-12-08T02:35:04-05:00",
-    "2026-12-13": "2026-12-08T02:35:04-05:00",
-    "2026-12-14": "2026-12-08T02:35:04-05:00"
+    "2026-12-08": "2026-12-08T07:31:22-05:00",
+    "2026-12-09": "2026-12-08T07:31:22-05:00",
+    "2026-12-10": "2026-12-08T07:31:22-05:00",
+    "2026-12-11": "2026-12-08T07:31:22-05:00",
+    "2026-12-12": "2026-12-08T07:31:22-05:00",
+    "2026-12-13": "2026-12-08T07:31:22-05:00",
+    "2026-12-14": "2026-12-08T07:31:22-05:00"
    }
   },
   {
@@ -1595,15 +1594,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-09": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-10": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-11": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-12": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-13": "error:RuntimeError:profile page HTTP 404 (OpenTable)",
-    "2026-12-14": "error:RuntimeError:profile page HTTP 404 (OpenTable)"
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:42:31-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Woods Hill Pier 4",
@@ -1705,15 +1704,15 @@
     "2026-12-08": "closed",
     "2026-12-10": "closed"
    },
-   "checked_at": "2026-12-08T02:35:16-05:00",
+   "checked_at": "2026-12-08T07:31:33-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:35:16-05:00",
-    "2026-12-09": "2026-12-08T02:35:16-05:00",
-    "2026-12-10": "2026-12-08T02:35:16-05:00",
-    "2026-12-11": "2026-12-08T02:35:16-05:00",
-    "2026-12-12": "2026-12-08T02:35:16-05:00",
-    "2026-12-13": "2026-12-08T02:35:16-05:00",
-    "2026-12-14": "2026-12-08T02:35:16-05:00"
+    "2026-12-08": "2026-12-08T07:31:33-05:00",
+    "2026-12-09": "2026-12-08T07:31:33-05:00",
+    "2026-12-10": "2026-12-08T07:31:33-05:00",
+    "2026-12-11": "2026-12-08T07:31:33-05:00",
+    "2026-12-12": "2026-12-08T07:31:33-05:00",
+    "2026-12-13": "2026-12-08T07:31:33-05:00",
+    "2026-12-14": "2026-12-08T07:31:33-05:00"
    }
   },
   {
@@ -1738,15 +1737,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:42:57-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Zurito",
@@ -1890,15 +1889,15 @@
     "2026-12-13": "ok",
     "2026-12-14": "ok"
    },
-   "checked_at": "2026-12-08T02:35:31-05:00",
+   "checked_at": "2026-12-08T07:31:56-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:35:31-05:00",
-    "2026-12-09": "2026-12-08T02:35:31-05:00",
-    "2026-12-10": "2026-12-08T02:35:31-05:00",
-    "2026-12-11": "2026-12-08T02:35:31-05:00",
-    "2026-12-12": "2026-12-08T02:35:31-05:00",
-    "2026-12-13": "2026-12-08T02:35:31-05:00",
-    "2026-12-14": "2026-12-08T02:35:31-05:00"
+    "2026-12-08": "2026-12-08T07:31:56-05:00",
+    "2026-12-09": "2026-12-08T07:31:56-05:00",
+    "2026-12-10": "2026-12-08T07:31:56-05:00",
+    "2026-12-11": "2026-12-08T07:31:56-05:00",
+    "2026-12-12": "2026-12-08T07:31:56-05:00",
+    "2026-12-13": "2026-12-08T07:31:56-05:00",
+    "2026-12-14": "2026-12-08T07:31:56-05:00"
    }
   },
   {
@@ -1932,7 +1931,7 @@
     "2026-12-14": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-08T02:36:25-05:00"
+   "checked_at": "2026-12-08T07:33:10-05:00"
   },
   {
    "name": "Yvonne's",
@@ -2024,15 +2023,15 @@
     "2026-12-13": "ok",
     "2026-12-14": "ok"
    },
-   "checked_at": "2026-12-08T02:36:25-05:00",
+   "checked_at": "2026-12-08T07:33:10-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:36:25-05:00",
-    "2026-12-09": "2026-12-08T02:36:25-05:00",
-    "2026-12-10": "2026-12-08T02:36:25-05:00",
-    "2026-12-11": "2026-12-08T02:36:25-05:00",
-    "2026-12-12": "2026-12-08T02:36:25-05:00",
-    "2026-12-13": "2026-12-08T02:36:25-05:00",
-    "2026-12-14": "2026-12-08T02:36:25-05:00"
+    "2026-12-08": "2026-12-08T07:33:10-05:00",
+    "2026-12-09": "2026-12-08T07:33:10-05:00",
+    "2026-12-10": "2026-12-08T07:33:10-05:00",
+    "2026-12-11": "2026-12-08T07:33:10-05:00",
+    "2026-12-12": "2026-12-08T07:33:10-05:00",
+    "2026-12-13": "2026-12-08T07:33:10-05:00",
+    "2026-12-14": "2026-12-08T07:33:10-05:00"
    }
   },
   {
@@ -2108,15 +2107,15 @@
     "2026-12-13": "closed",
     "2026-12-14": "closed"
    },
-   "checked_at": "2026-12-08T02:35:44-05:00",
+   "checked_at": "2026-12-08T07:32:09-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:35:44-05:00",
-    "2026-12-09": "2026-12-08T02:35:44-05:00",
-    "2026-12-10": "2026-12-08T02:35:44-05:00",
-    "2026-12-11": "2026-12-08T02:35:44-05:00",
-    "2026-12-12": "2026-12-08T02:35:44-05:00",
-    "2026-12-13": "2026-12-08T02:35:44-05:00",
-    "2026-12-14": "2026-12-08T02:35:44-05:00"
+    "2026-12-08": "2026-12-08T07:32:09-05:00",
+    "2026-12-09": "2026-12-08T07:32:09-05:00",
+    "2026-12-10": "2026-12-08T07:32:09-05:00",
+    "2026-12-11": "2026-12-08T07:32:09-05:00",
+    "2026-12-12": "2026-12-08T07:32:09-05:00",
+    "2026-12-13": "2026-12-08T07:32:09-05:00",
+    "2026-12-14": "2026-12-08T07:32:09-05:00"
    }
   },
   {
@@ -2150,7 +2149,7 @@
     "2026-12-14": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-08T02:36:25-05:00"
+   "checked_at": "2026-12-08T07:33:10-05:00"
   },
   {
    "name": "Blossom Bar",
@@ -2182,16 +2181,7 @@
     "2026-12-13": "none",
     "2026-12-14": "none"
    },
-   "day_notes": {
-    "2026-12-08": "not on calendar",
-    "2026-12-09": "not on calendar",
-    "2026-12-10": "not on calendar",
-    "2026-12-11": "not on calendar",
-    "2026-12-12": "not on calendar",
-    "2026-12-13": "not on calendar",
-    "2026-12-14": "not on calendar"
-   },
-   "checked_at": "2026-12-08T02:43:09-05:00",
+   "checked_at": "2026-12-08T07:34:52-05:00",
    "good_at": {
     "2026-12-08": "2026-12-08T02:43:09-05:00",
     "2026-12-09": "2026-12-08T02:43:09-05:00",
@@ -2200,6 +2190,15 @@
     "2026-12-12": "2026-12-08T02:43:09-05:00",
     "2026-12-13": "2026-12-08T02:43:09-05:00",
     "2026-12-14": "2026-12-08T02:43:09-05:00"
+   },
+   "day_notes": {
+    "2026-12-08": "stale: last good check 12-08 02:43",
+    "2026-12-09": "stale: last good check 12-08 02:43",
+    "2026-12-10": "stale: last good check 12-08 02:43",
+    "2026-12-11": "stale: last good check 12-08 02:43",
+    "2026-12-12": "stale: last good check 12-08 02:43",
+    "2026-12-13": "stale: last good check 12-08 02:43",
+    "2026-12-14": "stale: last good check 12-08 02:43"
    }
   },
   {
@@ -2224,15 +2223,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:43:31-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Toro",
@@ -2256,15 +2255,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:44:02-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Fox & the Knife",
@@ -2288,15 +2287,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:44:31-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Row 34",
@@ -2320,15 +2319,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:45:01-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   },
   {
    "name": "Baleia",
@@ -2387,8 +2386,6 @@
      "5:15 PM",
      "5:30 PM",
      "5:45 PM",
-     "8:30 PM",
-     "8:45 PM",
      "9:00 PM",
      "9:15 PM",
      "9:30 PM",
@@ -2456,15 +2453,15 @@
    "day_notes": {
     "2026-12-08": "closed"
    },
-   "checked_at": "2026-12-08T02:35:57-05:00",
+   "checked_at": "2026-12-08T07:32:27-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:35:57-05:00",
-    "2026-12-09": "2026-12-08T02:35:57-05:00",
-    "2026-12-10": "2026-12-08T02:35:57-05:00",
-    "2026-12-11": "2026-12-08T02:35:57-05:00",
-    "2026-12-12": "2026-12-08T02:35:57-05:00",
-    "2026-12-13": "2026-12-08T02:35:57-05:00",
-    "2026-12-14": "2026-12-08T02:35:57-05:00"
+    "2026-12-08": "2026-12-08T07:32:27-05:00",
+    "2026-12-09": "2026-12-08T07:32:27-05:00",
+    "2026-12-10": "2026-12-08T07:32:27-05:00",
+    "2026-12-11": "2026-12-08T07:32:27-05:00",
+    "2026-12-12": "2026-12-08T07:32:27-05:00",
+    "2026-12-13": "2026-12-08T07:32:27-05:00",
+    "2026-12-14": "2026-12-08T07:32:27-05:00"
    }
   },
   {
@@ -2544,15 +2541,15 @@
     "2026-12-11": "sold-out",
     "2026-12-12": "sold-out"
    },
-   "checked_at": "2026-12-08T02:36:07-05:00",
+   "checked_at": "2026-12-08T07:32:41-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:36:07-05:00",
-    "2026-12-09": "2026-12-08T02:36:07-05:00",
-    "2026-12-10": "2026-12-08T02:36:07-05:00",
-    "2026-12-11": "2026-12-08T02:36:07-05:00",
-    "2026-12-12": "2026-12-08T02:36:07-05:00",
-    "2026-12-13": "2026-12-08T02:36:07-05:00",
-    "2026-12-14": "2026-12-08T02:36:07-05:00"
+    "2026-12-08": "2026-12-08T07:32:41-05:00",
+    "2026-12-09": "2026-12-08T07:32:41-05:00",
+    "2026-12-10": "2026-12-08T07:32:41-05:00",
+    "2026-12-11": "2026-12-08T07:32:41-05:00",
+    "2026-12-12": "2026-12-08T07:32:41-05:00",
+    "2026-12-13": "2026-12-08T07:32:41-05:00",
+    "2026-12-14": "2026-12-08T07:32:41-05:00"
    }
   },
   {
@@ -2585,11 +2582,7 @@
     "2026-12-13": "none",
     "2026-12-14": "none"
    },
-   "day_notes": {
-    "2026-12-08": "not on calendar",
-    "2026-12-14": "not on calendar"
-   },
-   "checked_at": "2026-12-08T02:45:11-05:00",
+   "checked_at": "2026-12-08T07:34:52-05:00",
    "good_at": {
     "2026-12-08": "2026-12-08T02:45:11-05:00",
     "2026-12-09": "2026-12-08T02:45:11-05:00",
@@ -2598,6 +2591,15 @@
     "2026-12-12": "2026-12-08T02:45:11-05:00",
     "2026-12-13": "2026-12-08T02:45:11-05:00",
     "2026-12-14": "2026-12-08T02:45:11-05:00"
+   },
+   "day_notes": {
+    "2026-12-08": "stale: last good check 12-08 02:45",
+    "2026-12-09": "stale: last good check 12-08 02:45",
+    "2026-12-10": "stale: last good check 12-08 02:45",
+    "2026-12-11": "stale: last good check 12-08 02:45",
+    "2026-12-12": "stale: last good check 12-08 02:45",
+    "2026-12-13": "stale: last good check 12-08 02:45",
+    "2026-12-14": "stale: last good check 12-08 02:45"
    }
   },
   {
@@ -2631,7 +2633,7 @@
     "2026-12-14": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-08T02:36:25-05:00"
+   "checked_at": "2026-12-08T07:33:10-05:00"
   },
   {
    "name": "The Koji Club",
@@ -2747,15 +2749,15 @@
     "2026-12-11": "sold-out",
     "2026-12-14": "closed"
    },
-   "checked_at": "2026-12-08T02:36:19-05:00",
+   "checked_at": "2026-12-08T07:32:59-05:00",
    "good_at": {
-    "2026-12-08": "2026-12-08T02:36:19-05:00",
-    "2026-12-09": "2026-12-08T02:36:19-05:00",
-    "2026-12-10": "2026-12-08T02:36:19-05:00",
-    "2026-12-11": "2026-12-08T02:36:19-05:00",
-    "2026-12-12": "2026-12-08T02:36:19-05:00",
-    "2026-12-13": "2026-12-08T02:36:19-05:00",
-    "2026-12-14": "2026-12-08T02:36:19-05:00"
+    "2026-12-08": "2026-12-08T07:32:59-05:00",
+    "2026-12-09": "2026-12-08T07:32:59-05:00",
+    "2026-12-10": "2026-12-08T07:32:59-05:00",
+    "2026-12-11": "2026-12-08T07:32:59-05:00",
+    "2026-12-12": "2026-12-08T07:32:59-05:00",
+    "2026-12-13": "2026-12-08T07:32:59-05:00",
+    "2026-12-14": "2026-12-08T07:32:59-05:00"
    }
   },
   {
@@ -2793,12 +2795,7 @@
     "2026-12-13": "none",
     "2026-12-14": "none"
    },
-   "day_notes": {
-    "2026-12-08": "not on calendar",
-    "2026-12-13": "not on calendar",
-    "2026-12-14": "not on calendar"
-   },
-   "checked_at": "2026-12-08T02:45:17-05:00",
+   "checked_at": "2026-12-08T07:34:52-05:00",
    "good_at": {
     "2026-12-08": "2026-12-08T02:45:17-05:00",
     "2026-12-09": "2026-12-08T02:45:17-05:00",
@@ -2807,6 +2804,15 @@
     "2026-12-12": "2026-12-08T02:45:17-05:00",
     "2026-12-13": "2026-12-08T02:45:17-05:00",
     "2026-12-14": "2026-12-08T02:45:17-05:00"
+   },
+   "day_notes": {
+    "2026-12-08": "stale: last good check 12-08 02:45",
+    "2026-12-09": "stale: last good check 12-08 02:45",
+    "2026-12-10": "stale: last good check 12-08 02:45",
+    "2026-12-11": "stale: last good check 12-08 02:45",
+    "2026-12-12": "stale: last good check 12-08 02:45",
+    "2026-12-13": "stale: last good check 12-08 02:45",
+    "2026-12-14": "stale: last good check 12-08 02:45"
    }
   },
   {
@@ -2831,15 +2837,15 @@
     "2026-12-14": []
    },
    "status": {
-    "2026-12-08": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-09": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-08": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-09": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-10": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-11": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-12": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-13": "error:RuntimeError:headless Chrome did not start",
+    "2026-12-14": "error:RuntimeError:headless Chrome did not start"
    },
-   "checked_at": "2026-12-08T02:45:39-05:00"
+   "checked_at": "2026-12-08T07:34:52-05:00"
   }
  ]
 }
