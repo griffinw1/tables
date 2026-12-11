@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T07:02:30-06:00",
+ "generated_at": "2026-12-11T11:53:39-06:00",
  "party": 6,
  "city": "dallas",
  "window": {
@@ -17,6 +17,7 @@
   "2026-12-17"
  ],
  "platforms_checked_this_run": [
+  "opentable",
   "phone",
   "resy",
   "sevenrooms",
@@ -56,7 +57,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Uchi",
@@ -139,7 +140,6 @@
      "6:15 PM",
      "6:30 PM",
      "6:45 PM",
-     "7:15 PM",
      "7:45 PM",
      "8:00 PM",
      "8:15 PM",
@@ -154,7 +154,6 @@
     "2026-12-16": [
      "5:00 PM",
      "5:15 PM",
-     "5:30 PM",
      "5:45 PM",
      "6:15 PM",
      "6:45 PM",
@@ -174,6 +173,7 @@
     ],
     "2026-12-17": [
      "5:00 PM",
+     "5:30 PM",
      "5:45 PM",
      "6:30 PM",
      "6:45 PM",
@@ -199,15 +199,15 @@
     "2026-12-16": "ok",
     "2026-12-17": "ok"
    },
-   "checked_at": "2026-12-11T07:02:03-06:00",
+   "checked_at": "2026-12-11T11:41:39-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:02:03-06:00",
-    "2026-12-12": "2026-12-11T07:02:03-06:00",
-    "2026-12-13": "2026-12-11T07:02:03-06:00",
-    "2026-12-14": "2026-12-11T07:02:03-06:00",
-    "2026-12-15": "2026-12-11T07:02:03-06:00",
-    "2026-12-16": "2026-12-11T07:02:03-06:00",
-    "2026-12-17": "2026-12-11T07:02:03-06:00"
+    "2026-12-11": "2026-12-11T11:41:39-06:00",
+    "2026-12-12": "2026-12-11T11:41:39-06:00",
+    "2026-12-13": "2026-12-11T11:41:39-06:00",
+    "2026-12-14": "2026-12-11T11:41:39-06:00",
+    "2026-12-15": "2026-12-11T11:41:39-06:00",
+    "2026-12-16": "2026-12-11T11:41:39-06:00",
+    "2026-12-17": "2026-12-11T11:41:39-06:00"
    }
   },
   {
@@ -237,10 +237,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:39:24-06:00"
+   "checked_at": "2026-12-11T11:42:24-06:00"
   },
   {
    "name": "Lucia",
@@ -281,15 +281,15 @@
     "2026-12-16": "sold-out",
     "2026-12-17": "sold-out"
    },
-   "checked_at": "2026-12-11T07:00:18-06:00",
+   "checked_at": "2026-12-11T11:39:46-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:00:18-06:00",
-    "2026-12-12": "2026-12-11T07:00:18-06:00",
-    "2026-12-13": "2026-12-11T07:00:18-06:00",
-    "2026-12-14": "2026-12-11T07:00:18-06:00",
-    "2026-12-15": "2026-12-11T07:00:18-06:00",
-    "2026-12-16": "2026-12-11T07:00:18-06:00",
-    "2026-12-17": "2026-12-11T07:00:18-06:00"
+    "2026-12-11": "2026-12-11T11:39:46-06:00",
+    "2026-12-12": "2026-12-11T11:39:46-06:00",
+    "2026-12-13": "2026-12-11T11:39:46-06:00",
+    "2026-12-14": "2026-12-11T11:39:46-06:00",
+    "2026-12-15": "2026-12-11T11:39:46-06:00",
+    "2026-12-16": "2026-12-11T11:39:46-06:00",
+    "2026-12-17": "2026-12-11T11:39:46-06:00"
    }
   },
   {
@@ -319,10 +319,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:39:50-06:00"
+   "checked_at": "2026-12-11T11:42:53-06:00"
   },
   {
    "name": "Naminohana",
@@ -355,7 +355,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "St. Martin's Wine Bistro",
@@ -458,15 +458,15 @@
    "day_notes": {
     "2026-12-12": "sold-out"
    },
-   "checked_at": "2026-12-11T07:00:27-06:00",
+   "checked_at": "2026-12-11T11:39:53-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:00:27-06:00",
-    "2026-12-12": "2026-12-11T07:00:27-06:00",
-    "2026-12-13": "2026-12-11T07:00:27-06:00",
-    "2026-12-14": "2026-12-11T07:00:27-06:00",
-    "2026-12-15": "2026-12-11T07:00:27-06:00",
-    "2026-12-16": "2026-12-11T07:00:27-06:00",
-    "2026-12-17": "2026-12-11T07:00:27-06:00"
+    "2026-12-11": "2026-12-11T11:39:53-06:00",
+    "2026-12-12": "2026-12-11T11:39:53-06:00",
+    "2026-12-13": "2026-12-11T11:39:53-06:00",
+    "2026-12-14": "2026-12-11T11:39:53-06:00",
+    "2026-12-15": "2026-12-11T11:39:53-06:00",
+    "2026-12-16": "2026-12-11T11:39:53-06:00",
+    "2026-12-17": "2026-12-11T11:39:53-06:00"
    }
   },
   {
@@ -496,10 +496,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:40:18-06:00"
+   "checked_at": "2026-12-11T11:43:22-06:00"
   },
   {
    "name": "Stillwell's",
@@ -528,10 +528,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:40:45-06:00"
+   "checked_at": "2026-12-11T11:43:52-06:00"
   },
   {
    "name": "Nuri Steakhouse",
@@ -560,10 +560,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:41:13-06:00"
+   "checked_at": "2026-12-11T11:44:23-06:00"
   },
   {
    "name": "El Carlos Elegante",
@@ -592,10 +592,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:41:41-06:00"
+   "checked_at": "2026-12-11T11:44:50-06:00"
   },
   {
    "name": "Town Hearth",
@@ -624,10 +624,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:42:09-06:00"
+   "checked_at": "2026-12-11T11:45:19-06:00"
   },
   {
    "name": "Bar Sardine",
@@ -656,10 +656,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:42:39-06:00"
+   "checked_at": "2026-12-11T11:45:47-06:00"
   },
   {
    "name": "Jack & Harry's",
@@ -688,10 +688,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:43:11-06:00"
+   "checked_at": "2026-12-11T11:46:18-06:00"
   },
   {
    "name": "Nonna Restaurant",
@@ -707,10 +707,7 @@
    "notes": "Resy slug: nonna-tx. Resy listing 'Nonna | Tabu' is at 4115 Lomo Alto Dr with phone +1 214-521-1800, matching Nonna (Tabu appears to be its bar). OpenTable says not on its network. Official site nonnadallas.com failed TLS for us, so the booking link was not confirmed on the site itself.",
    "slots": {
     "2026-12-11": [],
-    "2026-12-12": [
-     "8:00 PM",
-     "8:30 PM"
-    ],
+    "2026-12-12": [],
     "2026-12-13": [],
     "2026-12-14": [
      "5:00 PM",
@@ -744,7 +741,7 @@
    },
    "status": {
     "2026-12-11": "none",
-    "2026-12-12": "ok",
+    "2026-12-12": "none",
     "2026-12-13": "none",
     "2026-12-14": "ok",
     "2026-12-15": "ok",
@@ -752,17 +749,18 @@
     "2026-12-17": "ok"
    },
    "day_notes": {
+    "2026-12-12": "sold-out",
     "2026-12-13": "closed"
    },
-   "checked_at": "2026-12-11T07:00:36-06:00",
+   "checked_at": "2026-12-11T11:40:06-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:00:36-06:00",
-    "2026-12-12": "2026-12-11T07:00:36-06:00",
-    "2026-12-13": "2026-12-11T07:00:36-06:00",
-    "2026-12-14": "2026-12-11T07:00:36-06:00",
-    "2026-12-15": "2026-12-11T07:00:36-06:00",
-    "2026-12-16": "2026-12-11T07:00:36-06:00",
-    "2026-12-17": "2026-12-11T07:00:36-06:00"
+    "2026-12-11": "2026-12-11T11:40:06-06:00",
+    "2026-12-12": "2026-12-11T11:40:06-06:00",
+    "2026-12-13": "2026-12-11T11:40:06-06:00",
+    "2026-12-14": "2026-12-11T11:40:06-06:00",
+    "2026-12-15": "2026-12-11T11:40:06-06:00",
+    "2026-12-16": "2026-12-11T11:40:06-06:00",
+    "2026-12-17": "2026-12-11T11:40:06-06:00"
    }
   },
   {
@@ -796,7 +794,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "call",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Fachini",
@@ -832,15 +830,15 @@
     "2026-12-13": "sold-out",
     "2026-12-14": "sold-out"
    },
-   "checked_at": "2026-12-11T07:00:43-06:00",
+   "checked_at": "2026-12-11T11:40:12-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:00:43-06:00",
-    "2026-12-12": "2026-12-11T07:00:43-06:00",
-    "2026-12-13": "2026-12-11T07:00:43-06:00",
-    "2026-12-14": "2026-12-11T07:00:43-06:00",
-    "2026-12-15": "2026-12-11T07:00:43-06:00",
-    "2026-12-16": "2026-12-11T07:00:43-06:00",
-    "2026-12-17": "2026-12-11T07:00:43-06:00"
+    "2026-12-11": "2026-12-11T11:40:12-06:00",
+    "2026-12-12": "2026-12-11T11:40:12-06:00",
+    "2026-12-13": "2026-12-11T11:40:12-06:00",
+    "2026-12-14": "2026-12-11T11:40:12-06:00",
+    "2026-12-15": "2026-12-11T11:40:12-06:00",
+    "2026-12-16": "2026-12-11T11:40:12-06:00",
+    "2026-12-17": "2026-12-11T11:40:12-06:00"
    }
   },
   {
@@ -870,10 +868,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:43:41-06:00"
+   "checked_at": "2026-12-11T11:46:46-06:00"
   },
   {
    "name": "Al Biernat's",
@@ -902,10 +900,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:44:07-06:00"
+   "checked_at": "2026-12-11T11:47:17-06:00"
   },
   {
    "name": "il Bracco",
@@ -934,10 +932,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:44:34-06:00"
+   "checked_at": "2026-12-11T11:47:44-06:00"
   },
   {
    "name": "El Molino",
@@ -966,10 +964,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:45:04-06:00"
+   "checked_at": "2026-12-11T11:48:12-06:00"
   },
   {
    "name": "The Honor Bar",
@@ -1002,7 +1000,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Hillstone",
@@ -1035,7 +1033,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Quarter Acre",
@@ -1064,10 +1062,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:45:31-06:00"
+   "checked_at": "2026-12-11T11:48:40-06:00"
   },
   {
    "name": "Las Palmas Tex-Mex",
@@ -1115,15 +1113,18 @@
     "2026-12-16": "ok",
     "2026-12-17": "ok"
    },
-   "checked_at": "2026-12-11T07:00:53-06:00",
+   "day_notes": {
+    "2026-12-11": "sold-out"
+   },
+   "checked_at": "2026-12-11T11:40:21-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:00:53-06:00",
-    "2026-12-12": "2026-12-11T07:00:53-06:00",
-    "2026-12-13": "2026-12-11T07:00:53-06:00",
-    "2026-12-14": "2026-12-11T07:00:53-06:00",
-    "2026-12-15": "2026-12-11T07:00:53-06:00",
-    "2026-12-16": "2026-12-11T07:00:53-06:00",
-    "2026-12-17": "2026-12-11T07:00:53-06:00"
+    "2026-12-11": "2026-12-11T11:40:21-06:00",
+    "2026-12-12": "2026-12-11T11:40:21-06:00",
+    "2026-12-13": "2026-12-11T11:40:21-06:00",
+    "2026-12-14": "2026-12-11T11:40:21-06:00",
+    "2026-12-15": "2026-12-11T11:40:21-06:00",
+    "2026-12-16": "2026-12-11T11:40:21-06:00",
+    "2026-12-17": "2026-12-11T11:40:21-06:00"
    }
   },
   {
@@ -1160,15 +1161,15 @@
     "2026-12-13": "not on calendar",
     "2026-12-14": "not on calendar"
    },
-   "checked_at": "2026-12-11T07:02:27-06:00",
+   "checked_at": "2026-12-11T11:48:51-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:02:27-06:00",
-    "2026-12-12": "2026-12-11T07:02:27-06:00",
-    "2026-12-13": "2026-12-11T07:02:27-06:00",
-    "2026-12-14": "2026-12-11T07:02:27-06:00",
-    "2026-12-15": "2026-12-11T07:02:27-06:00",
-    "2026-12-16": "2026-12-11T07:02:27-06:00",
-    "2026-12-17": "2026-12-11T07:02:27-06:00"
+    "2026-12-11": "2026-12-11T11:48:51-06:00",
+    "2026-12-12": "2026-12-11T11:48:51-06:00",
+    "2026-12-13": "2026-12-11T11:48:51-06:00",
+    "2026-12-14": "2026-12-11T11:48:51-06:00",
+    "2026-12-15": "2026-12-11T11:48:51-06:00",
+    "2026-12-16": "2026-12-11T11:48:51-06:00",
+    "2026-12-17": "2026-12-11T11:48:51-06:00"
    }
   },
   {
@@ -1217,15 +1218,15 @@
     "2026-12-16": "ok",
     "2026-12-17": "ok"
    },
-   "checked_at": "2026-12-11T07:02:09-06:00",
+   "checked_at": "2026-12-11T11:41:44-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:02:09-06:00",
-    "2026-12-12": "2026-12-11T07:02:09-06:00",
-    "2026-12-13": "2026-12-11T07:02:09-06:00",
-    "2026-12-14": "2026-12-11T07:02:09-06:00",
-    "2026-12-15": "2026-12-11T07:02:09-06:00",
-    "2026-12-16": "2026-12-11T07:02:09-06:00",
-    "2026-12-17": "2026-12-11T07:02:09-06:00"
+    "2026-12-11": "2026-12-11T11:41:44-06:00",
+    "2026-12-12": "2026-12-11T11:41:44-06:00",
+    "2026-12-13": "2026-12-11T11:41:44-06:00",
+    "2026-12-14": "2026-12-11T11:41:44-06:00",
+    "2026-12-15": "2026-12-11T11:41:44-06:00",
+    "2026-12-16": "2026-12-11T11:41:44-06:00",
+    "2026-12-17": "2026-12-11T11:41:44-06:00"
    }
   },
   {
@@ -1277,15 +1278,15 @@
     "2026-12-14": "closed",
     "2026-12-15": "closed"
    },
-   "checked_at": "2026-12-11T07:01:01-06:00",
+   "checked_at": "2026-12-11T11:40:33-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:01:01-06:00",
-    "2026-12-12": "2026-12-11T07:01:01-06:00",
-    "2026-12-13": "2026-12-11T07:01:01-06:00",
-    "2026-12-14": "2026-12-11T07:01:01-06:00",
-    "2026-12-15": "2026-12-11T07:01:01-06:00",
-    "2026-12-16": "2026-12-11T07:01:01-06:00",
-    "2026-12-17": "2026-12-11T07:01:01-06:00"
+    "2026-12-11": "2026-12-11T11:40:33-06:00",
+    "2026-12-12": "2026-12-11T11:40:33-06:00",
+    "2026-12-13": "2026-12-11T11:40:33-06:00",
+    "2026-12-14": "2026-12-11T11:40:33-06:00",
+    "2026-12-15": "2026-12-11T11:40:33-06:00",
+    "2026-12-16": "2026-12-11T11:40:33-06:00",
+    "2026-12-17": "2026-12-11T11:40:33-06:00"
    }
   },
   {
@@ -1303,8 +1304,8 @@
    "slots": {
     "2026-12-11": [
      "5:00 PM",
-     "5:15 PM",
-     "5:30 PM",
+     "8:00 PM",
+     "8:15 PM",
      "8:45 PM",
      "9:00 PM",
      "9:15 PM",
@@ -1316,6 +1317,7 @@
      "5:00 PM",
      "5:15 PM",
      "6:00 PM",
+     "7:00 PM",
      "7:15 PM",
      "7:30 PM",
      "7:45 PM",
@@ -1438,15 +1440,15 @@
     "2026-12-16": "ok",
     "2026-12-17": "ok"
    },
-   "checked_at": "2026-12-11T07:01:11-06:00",
+   "checked_at": "2026-12-11T11:40:46-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:01:11-06:00",
-    "2026-12-12": "2026-12-11T07:01:11-06:00",
-    "2026-12-13": "2026-12-11T07:01:11-06:00",
-    "2026-12-14": "2026-12-11T07:01:11-06:00",
-    "2026-12-15": "2026-12-11T07:01:11-06:00",
-    "2026-12-16": "2026-12-11T07:01:11-06:00",
-    "2026-12-17": "2026-12-11T07:01:11-06:00"
+    "2026-12-11": "2026-12-11T11:40:46-06:00",
+    "2026-12-12": "2026-12-11T11:40:46-06:00",
+    "2026-12-13": "2026-12-11T11:40:46-06:00",
+    "2026-12-14": "2026-12-11T11:40:46-06:00",
+    "2026-12-15": "2026-12-11T11:40:46-06:00",
+    "2026-12-16": "2026-12-11T11:40:46-06:00",
+    "2026-12-17": "2026-12-11T11:40:46-06:00"
    }
   },
   {
@@ -1476,10 +1478,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:46:02-06:00"
+   "checked_at": "2026-12-11T11:49:13-06:00"
   },
   {
    "name": "M\u0100BO",
@@ -1508,10 +1510,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:46:29-06:00"
+   "checked_at": "2026-12-11T11:49:42-06:00"
   },
   {
    "name": "Sushi Kozy",
@@ -1540,10 +1542,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:46:57-06:00"
+   "checked_at": "2026-12-11T11:50:13-06:00"
   },
   {
    "name": "Carbone Dallas",
@@ -1562,7 +1564,6 @@
      "5:00 PM",
      "5:15 PM",
      "5:30 PM",
-     "6:15 PM",
      "9:00 PM",
      "9:15 PM",
      "9:30 PM",
@@ -1575,7 +1576,6 @@
      "5:15 PM",
      "5:30 PM",
      "5:45 PM",
-     "6:15 PM",
      "6:30 PM",
      "6:45 PM",
      "7:00 PM",
@@ -1678,15 +1678,15 @@
     "2026-12-16": "ok",
     "2026-12-17": "ok"
    },
-   "checked_at": "2026-12-11T07:01:22-06:00",
+   "checked_at": "2026-12-11T11:40:59-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:01:22-06:00",
-    "2026-12-12": "2026-12-11T07:01:22-06:00",
-    "2026-12-13": "2026-12-11T07:01:22-06:00",
-    "2026-12-14": "2026-12-11T07:01:22-06:00",
-    "2026-12-15": "2026-12-11T07:01:22-06:00",
-    "2026-12-16": "2026-12-11T07:01:22-06:00",
-    "2026-12-17": "2026-12-11T07:01:22-06:00"
+    "2026-12-11": "2026-12-11T11:40:59-06:00",
+    "2026-12-12": "2026-12-11T11:40:59-06:00",
+    "2026-12-13": "2026-12-11T11:40:59-06:00",
+    "2026-12-14": "2026-12-11T11:40:59-06:00",
+    "2026-12-15": "2026-12-11T11:40:59-06:00",
+    "2026-12-16": "2026-12-11T11:40:59-06:00",
+    "2026-12-17": "2026-12-11T11:40:59-06:00"
    }
   },
   {
@@ -1716,10 +1716,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:47:23-06:00"
+   "checked_at": "2026-12-11T11:50:41-06:00"
   },
   {
    "name": "Ol\u014dy\u014d",
@@ -1769,15 +1769,15 @@
     "2026-12-13": "closed",
     "2026-12-14": "closed"
    },
-   "checked_at": "2026-12-11T07:01:28-06:00",
+   "checked_at": "2026-12-11T11:41:07-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:01:28-06:00",
-    "2026-12-12": "2026-12-11T07:01:28-06:00",
-    "2026-12-13": "2026-12-11T07:01:28-06:00",
-    "2026-12-14": "2026-12-11T07:01:28-06:00",
-    "2026-12-15": "2026-12-11T07:01:28-06:00",
-    "2026-12-16": "2026-12-11T07:01:28-06:00",
-    "2026-12-17": "2026-12-11T07:01:28-06:00"
+    "2026-12-11": "2026-12-11T11:41:07-06:00",
+    "2026-12-12": "2026-12-11T11:41:07-06:00",
+    "2026-12-13": "2026-12-11T11:41:07-06:00",
+    "2026-12-14": "2026-12-11T11:41:07-06:00",
+    "2026-12-15": "2026-12-11T11:41:07-06:00",
+    "2026-12-16": "2026-12-11T11:41:07-06:00",
+    "2026-12-17": "2026-12-11T11:41:07-06:00"
    }
   },
   {
@@ -1807,10 +1807,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:47:52-06:00"
+   "checked_at": "2026-12-11T11:51:11-06:00"
   },
   {
    "name": "Tango Room",
@@ -1893,15 +1893,15 @@
     "2026-12-13": "closed",
     "2026-12-14": "closed"
    },
-   "checked_at": "2026-12-11T07:01:36-06:00",
+   "checked_at": "2026-12-11T11:41:15-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:01:36-06:00",
-    "2026-12-12": "2026-12-11T07:01:36-06:00",
-    "2026-12-13": "2026-12-11T07:01:36-06:00",
-    "2026-12-14": "2026-12-11T07:01:36-06:00",
-    "2026-12-15": "2026-12-11T07:01:36-06:00",
-    "2026-12-16": "2026-12-11T07:01:36-06:00",
-    "2026-12-17": "2026-12-11T07:01:36-06:00"
+    "2026-12-11": "2026-12-11T11:41:15-06:00",
+    "2026-12-12": "2026-12-11T11:41:15-06:00",
+    "2026-12-13": "2026-12-11T11:41:15-06:00",
+    "2026-12-14": "2026-12-11T11:41:15-06:00",
+    "2026-12-15": "2026-12-11T11:41:15-06:00",
+    "2026-12-16": "2026-12-11T11:41:15-06:00",
+    "2026-12-17": "2026-12-11T11:41:15-06:00"
    }
   },
   {
@@ -1947,7 +1947,6 @@
     ],
     "2026-12-16": [
      "5:00 PM",
-     "7:30 PM",
      "8:00 PM",
      "8:30 PM",
      "9:00 PM",
@@ -1967,15 +1966,18 @@
     "2026-12-16": "ok",
     "2026-12-17": "ok"
    },
-   "checked_at": "2026-12-11T07:01:46-06:00",
+   "day_notes": {
+    "2026-12-11": "sold-out"
+   },
+   "checked_at": "2026-12-11T11:41:25-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:01:46-06:00",
-    "2026-12-12": "2026-12-11T07:01:46-06:00",
-    "2026-12-13": "2026-12-11T07:01:46-06:00",
-    "2026-12-14": "2026-12-11T07:01:46-06:00",
-    "2026-12-15": "2026-12-11T07:01:46-06:00",
-    "2026-12-16": "2026-12-11T07:01:46-06:00",
-    "2026-12-17": "2026-12-11T07:01:46-06:00"
+    "2026-12-11": "2026-12-11T11:41:25-06:00",
+    "2026-12-12": "2026-12-11T11:41:25-06:00",
+    "2026-12-13": "2026-12-11T11:41:25-06:00",
+    "2026-12-14": "2026-12-11T11:41:25-06:00",
+    "2026-12-15": "2026-12-11T11:41:25-06:00",
+    "2026-12-16": "2026-12-11T11:41:25-06:00",
+    "2026-12-17": "2026-12-11T11:41:25-06:00"
    }
   },
   {
@@ -1995,7 +1997,6 @@
      "5:00 PM",
      "5:15 PM",
      "5:30 PM",
-     "8:00 PM",
      "8:45 PM",
      "9:15 PM",
      "9:30 PM",
@@ -2003,6 +2004,9 @@
      "10:00 PM"
     ],
     "2026-12-12": [
+     "5:00 PM",
+     "5:15 PM",
+     "5:30 PM",
      "9:15 PM",
      "9:30 PM",
      "9:45 PM",
@@ -2109,15 +2113,15 @@
     "2026-12-16": "ok",
     "2026-12-17": "ok"
    },
-   "checked_at": "2026-12-11T07:02:16-06:00",
+   "checked_at": "2026-12-11T11:41:53-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:02:16-06:00",
-    "2026-12-12": "2026-12-11T07:02:16-06:00",
-    "2026-12-13": "2026-12-11T07:02:16-06:00",
-    "2026-12-14": "2026-12-11T07:02:16-06:00",
-    "2026-12-15": "2026-12-11T07:02:16-06:00",
-    "2026-12-16": "2026-12-11T07:02:16-06:00",
-    "2026-12-17": "2026-12-11T07:02:16-06:00"
+    "2026-12-11": "2026-12-11T11:41:53-06:00",
+    "2026-12-12": "2026-12-11T11:41:53-06:00",
+    "2026-12-13": "2026-12-11T11:41:53-06:00",
+    "2026-12-14": "2026-12-11T11:41:53-06:00",
+    "2026-12-15": "2026-12-11T11:41:53-06:00",
+    "2026-12-16": "2026-12-11T11:41:53-06:00",
+    "2026-12-17": "2026-12-11T11:41:53-06:00"
    }
   },
   {
@@ -2151,7 +2155,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Namo",
@@ -2180,10 +2184,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:48:22-06:00"
+   "checked_at": "2026-12-11T11:51:39-06:00"
   },
   {
    "name": "Koryo Korean BBQ",
@@ -2216,7 +2220,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Nick & Sam's",
@@ -2245,10 +2249,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:48:52-06:00"
+   "checked_at": "2026-12-11T11:52:06-06:00"
   },
   {
    "name": "Yujo",
@@ -2277,10 +2281,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:49:20-06:00"
+   "checked_at": "2026-12-11T11:52:37-06:00"
   },
   {
    "name": "Bar Colette",
@@ -2309,10 +2313,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:49:46-06:00"
+   "checked_at": "2026-12-11T11:53:03-06:00"
   },
   {
    "name": "Vintage Wine Bar",
@@ -2345,7 +2349,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Ayahuasca Cantina",
@@ -2361,11 +2365,7 @@
    "notes": "Resy slug: xaman-cafe. Speakeasy at the back of Xam\u00e1n Caf\u00e9 (334 W Jefferson Blvd). Its page on the Xaman site uses a Resy widget for venueId 59115 ('Xaman Cafe'); the Resy venue's own URL points to /ayahuasca. Also bookable by phone. Full dinner menu Fri/Sat.",
    "slots": {
     "2026-12-11": [
-     "7:00 PM",
-     "8:00 PM",
-     "8:30 PM",
-     "9:00 PM",
-     "10:00 PM"
+     "7:00 PM"
     ],
     "2026-12-12": [
      "5:00 PM",
@@ -2434,15 +2434,15 @@
     "2026-12-14": "sold-out",
     "2026-12-15": "sold-out"
    },
-   "checked_at": "2026-12-11T07:01:53-06:00",
+   "checked_at": "2026-12-11T11:41:31-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:01:53-06:00",
-    "2026-12-12": "2026-12-11T07:01:53-06:00",
-    "2026-12-13": "2026-12-11T07:01:53-06:00",
-    "2026-12-14": "2026-12-11T07:01:53-06:00",
-    "2026-12-15": "2026-12-11T07:01:53-06:00",
-    "2026-12-16": "2026-12-11T07:01:53-06:00",
-    "2026-12-17": "2026-12-11T07:01:53-06:00"
+    "2026-12-11": "2026-12-11T11:41:31-06:00",
+    "2026-12-12": "2026-12-11T11:41:31-06:00",
+    "2026-12-13": "2026-12-11T11:41:31-06:00",
+    "2026-12-14": "2026-12-11T11:41:31-06:00",
+    "2026-12-15": "2026-12-11T11:41:31-06:00",
+    "2026-12-16": "2026-12-11T11:41:31-06:00",
+    "2026-12-17": "2026-12-11T11:41:31-06:00"
    }
   },
   {
@@ -2476,7 +2476,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Marlowe Lounge",
@@ -2517,8 +2517,7 @@
      "7:15 PM",
      "7:45 PM",
      "8:00 PM",
-     "8:15 PM",
-     "8:30 PM"
+     "8:15 PM"
     ]
    },
    "status": {
@@ -2530,15 +2529,15 @@
     "2026-12-16": "ok",
     "2026-12-17": "ok"
    },
-   "checked_at": "2026-12-11T07:02:21-06:00",
+   "checked_at": "2026-12-11T11:41:57-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:02:21-06:00",
-    "2026-12-12": "2026-12-11T07:02:21-06:00",
-    "2026-12-13": "2026-12-11T07:02:21-06:00",
-    "2026-12-14": "2026-12-11T07:02:21-06:00",
-    "2026-12-15": "2026-12-11T07:02:21-06:00",
-    "2026-12-16": "2026-12-11T07:02:21-06:00",
-    "2026-12-17": "2026-12-11T07:02:21-06:00"
+    "2026-12-11": "2026-12-11T11:41:57-06:00",
+    "2026-12-12": "2026-12-11T11:41:57-06:00",
+    "2026-12-13": "2026-12-11T11:41:57-06:00",
+    "2026-12-14": "2026-12-11T11:41:57-06:00",
+    "2026-12-15": "2026-12-11T11:41:57-06:00",
+    "2026-12-16": "2026-12-11T11:41:57-06:00",
+    "2026-12-17": "2026-12-11T11:41:57-06:00"
    }
   },
   {
@@ -2572,7 +2571,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Mike's Gemini Twin Lounge",
@@ -2605,7 +2604,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "The Mansion Bar",
@@ -2638,7 +2637,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "call",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Apothecary",
@@ -2801,15 +2800,15 @@
    "day_notes": {
     "2026-12-14": "not on calendar"
    },
-   "checked_at": "2026-12-11T07:02:30-06:00",
+   "checked_at": "2026-12-11T11:53:13-06:00",
    "good_at": {
-    "2026-12-11": "2026-12-11T07:02:30-06:00",
-    "2026-12-12": "2026-12-11T07:02:30-06:00",
-    "2026-12-13": "2026-12-11T07:02:30-06:00",
-    "2026-12-14": "2026-12-11T07:02:30-06:00",
-    "2026-12-15": "2026-12-11T07:02:30-06:00",
-    "2026-12-16": "2026-12-11T07:02:30-06:00",
-    "2026-12-17": "2026-12-11T07:02:30-06:00"
+    "2026-12-11": "2026-12-11T11:53:13-06:00",
+    "2026-12-12": "2026-12-11T11:53:13-06:00",
+    "2026-12-13": "2026-12-11T11:53:13-06:00",
+    "2026-12-14": "2026-12-11T11:53:13-06:00",
+    "2026-12-15": "2026-12-11T11:53:13-06:00",
+    "2026-12-16": "2026-12-11T11:53:13-06:00",
+    "2026-12-17": "2026-12-11T11:53:13-06:00"
    }
   },
   {
@@ -2843,7 +2842,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Lounge Here",
@@ -2876,7 +2875,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "call",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "SILO",
@@ -2909,7 +2908,7 @@
     "2026-12-17": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-11T07:02:21-06:00"
+   "checked_at": "2026-12-11T11:41:57-06:00"
   },
   {
    "name": "Clifton Club Bar & Lounge",
@@ -2938,10 +2937,10 @@
     "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-16": "error:not checked yet",
-    "2026-12-17": "error:not checked yet"
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-17": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-09T05:50:16-06:00"
+   "checked_at": "2026-12-11T11:53:35-06:00"
   }
  ]
 }
