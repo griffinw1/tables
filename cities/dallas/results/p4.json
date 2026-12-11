@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:19:31-06:00",
+ "generated_at": "2026-12-10T18:27:18-06:00",
  "party": 4,
  "city": "dallas",
  "window": {
@@ -57,7 +57,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Uchi",
@@ -73,9 +73,6 @@
    "notes": "Official Uchi site links Dallas reservations to SevenRooms (explore/uchidallas, shared search with Uchiba + Uchiko Plano). A Resy listing (id 10806, slug uchi, 2817 Maple Ave) exists but the website does not use it. Not OpenTable.",
    "slots": {
     "2026-12-10": [
-     "5:00 PM",
-     "5:45 PM",
-     "7:45 PM",
      "8:00 PM",
      "8:15 PM",
      "8:30 PM",
@@ -118,7 +115,6 @@
     ],
     "2026-12-13": [
      "5:45 PM",
-     "6:00 PM",
      "6:15 PM",
      "6:30 PM",
      "6:45 PM",
@@ -126,7 +122,6 @@
      "7:15 PM",
      "7:30 PM",
      "7:45 PM",
-     "8:00 PM",
      "8:15 PM",
      "8:30 PM",
      "8:45 PM",
@@ -212,15 +207,15 @@
     "2026-12-15": "ok",
     "2026-12-16": "ok"
    },
-   "checked_at": "2026-12-10T10:07:44-06:00",
+   "checked_at": "2026-12-10T18:14:58-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T10:07:44-06:00",
-    "2026-12-11": "2026-12-10T10:07:44-06:00",
-    "2026-12-12": "2026-12-10T10:07:44-06:00",
-    "2026-12-13": "2026-12-10T10:07:44-06:00",
-    "2026-12-14": "2026-12-10T10:07:44-06:00",
-    "2026-12-15": "2026-12-10T10:07:44-06:00",
-    "2026-12-16": "2026-12-10T10:07:44-06:00"
+    "2026-12-10": "2026-12-10T18:14:58-06:00",
+    "2026-12-11": "2026-12-10T18:14:58-06:00",
+    "2026-12-12": "2026-12-10T18:14:58-06:00",
+    "2026-12-13": "2026-12-10T18:14:58-06:00",
+    "2026-12-14": "2026-12-10T18:14:58-06:00",
+    "2026-12-15": "2026-12-10T18:14:58-06:00",
+    "2026-12-16": "2026-12-10T18:14:58-06:00"
    }
   },
   {
@@ -253,7 +248,7 @@
     "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:14:50-06:00"
+   "checked_at": "2026-12-10T18:16:02-06:00"
   },
   {
    "name": "Lucia",
@@ -269,41 +264,41 @@
    "notes": "Resy slug: lucia. Website 'Book your Lucia reservation on Resy' (links resy.com/cities/dfw/lucia). 287 N Bishop Ave. Dining room Tue-Sat 5-10pm. Resy party size 1-6. Notoriously hard reservation. A 'dining room temporarily closed' notice in the site HTML is commented out (stale).",
    "slots": {
     "2026-12-10": [],
-    "2026-12-11": [],
+    "2026-12-11": [
+     "5:00 PM"
+    ],
     "2026-12-12": [],
     "2026-12-13": [],
     "2026-12-14": [],
     "2026-12-15": [],
-    "2026-12-16": [
-     "8:30 PM"
-    ]
+    "2026-12-16": []
    },
    "status": {
     "2026-12-10": "none",
-    "2026-12-11": "none",
+    "2026-12-11": "ok",
     "2026-12-12": "none",
     "2026-12-13": "none",
     "2026-12-14": "none",
     "2026-12-15": "none",
-    "2026-12-16": "ok"
+    "2026-12-16": "none"
    },
    "day_notes": {
     "2026-12-10": "sold-out",
-    "2026-12-11": "sold-out",
     "2026-12-12": "sold-out",
     "2026-12-13": "sold-out",
     "2026-12-14": "closed",
-    "2026-12-15": "sold-out"
+    "2026-12-15": "sold-out",
+    "2026-12-16": "sold-out"
    },
-   "checked_at": "2026-12-10T09:28:25-06:00",
+   "checked_at": "2026-12-10T18:12:18-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T09:28:25-06:00",
-    "2026-12-11": "2026-12-10T09:28:25-06:00",
-    "2026-12-12": "2026-12-10T09:28:25-06:00",
-    "2026-12-13": "2026-12-10T09:28:25-06:00",
-    "2026-12-14": "2026-12-10T09:28:25-06:00",
-    "2026-12-15": "2026-12-10T09:28:25-06:00",
-    "2026-12-16": "2026-12-10T09:28:25-06:00"
+    "2026-12-10": "2026-12-10T18:12:18-06:00",
+    "2026-12-11": "2026-12-10T18:12:18-06:00",
+    "2026-12-12": "2026-12-10T18:12:18-06:00",
+    "2026-12-13": "2026-12-10T18:12:18-06:00",
+    "2026-12-14": "2026-12-10T18:12:18-06:00",
+    "2026-12-15": "2026-12-10T18:12:18-06:00",
+    "2026-12-16": "2026-12-10T18:12:18-06:00"
    }
   },
   {
@@ -328,15 +323,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_NETWORK_CHANGED at https://www.opentable.com/restaurant/profile/1311778",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_NETWORK_CHANGED at https://www.opentable.com/restaurant/profile/1311778",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_NETWORK_CHANGED at https://www.opentable.com/restaurant/profile/1311778",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_NETWORK_CHANGED at https://www.opentable.com/restaurant/profile/1311778",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_NETWORK_CHANGED at https://www.opentable.com/restaurant/profile/1311778",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_NETWORK_CHANGED at https://www.opentable.com/restaurant/profile/1311778",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_NETWORK_CHANGED at https://www.opentable.com/restaurant/profile/1311778"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:14:58-06:00"
+   "checked_at": "2026-12-10T18:16:29-06:00"
   },
   {
    "name": "Naminohana",
@@ -369,7 +364,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "St. Martin's Wine Bistro",
@@ -385,10 +380,6 @@
    "notes": "Resy slug: st-martins. Official site links to Resy st-martins. Resy venue: 4223 Bryan St, Old East Dallas.",
    "slots": {
     "2026-12-10": [
-     "5:00 PM",
-     "5:15 PM",
-     "5:30 PM",
-     "5:45 PM",
      "8:30 PM",
      "8:45 PM",
      "9:00 PM"
@@ -397,6 +388,11 @@
      "5:00 PM",
      "5:15 PM",
      "5:30 PM",
+     "8:00 PM",
+     "8:15 PM",
+     "8:30 PM",
+     "8:45 PM",
+     "9:00 PM",
      "9:15 PM",
      "9:30 PM",
      "9:45 PM",
@@ -492,15 +488,15 @@
    "day_notes": {
     "2026-12-12": "sold-out"
    },
-   "checked_at": "2026-12-10T09:29:09-06:00",
+   "checked_at": "2026-12-10T18:12:33-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T09:29:09-06:00",
-    "2026-12-11": "2026-12-10T09:29:09-06:00",
-    "2026-12-12": "2026-12-10T09:29:09-06:00",
-    "2026-12-13": "2026-12-10T09:29:09-06:00",
-    "2026-12-14": "2026-12-10T09:29:09-06:00",
-    "2026-12-15": "2026-12-10T09:29:09-06:00",
-    "2026-12-16": "2026-12-10T09:29:09-06:00"
+    "2026-12-10": "2026-12-10T18:12:33-06:00",
+    "2026-12-11": "2026-12-10T18:12:33-06:00",
+    "2026-12-12": "2026-12-10T18:12:33-06:00",
+    "2026-12-13": "2026-12-10T18:12:33-06:00",
+    "2026-12-14": "2026-12-10T18:12:33-06:00",
+    "2026-12-15": "2026-12-10T18:12:33-06:00",
+    "2026-12-16": "2026-12-10T18:12:33-06:00"
    }
   },
   {
@@ -525,15 +521,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1433068",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1433068",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1433068",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1433068",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1433068",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1433068",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1433068"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:15:54-06:00"
+   "checked_at": "2026-12-10T18:17:00-06:00"
   },
   {
    "name": "Stillwell's",
@@ -557,15 +553,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1311763",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1311763",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1311763",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1311763",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1311763",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1311763",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1311763"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:16:03-06:00"
+   "checked_at": "2026-12-10T18:17:29-06:00"
   },
   {
    "name": "Nuri Steakhouse",
@@ -589,15 +585,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1266151",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1266151",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1266151",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1266151",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1266151",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1266151",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1266151"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:16:10-06:00"
+   "checked_at": "2026-12-10T18:17:59-06:00"
   },
   {
    "name": "El Carlos Elegante",
@@ -621,15 +617,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1287916",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1287916",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1287916",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1287916",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1287916",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1287916",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1287916"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:16:16-06:00"
+   "checked_at": "2026-12-10T18:18:27-06:00"
   },
   {
    "name": "Town Hearth",
@@ -653,15 +649,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/264862",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/264862",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/264862",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/264862",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/264862",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/264862",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/264862"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:16:21-06:00"
+   "checked_at": "2026-12-10T18:18:54-06:00"
   },
   {
    "name": "Bar Sardine",
@@ -685,15 +681,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1399624",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1399624",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1399624",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1399624",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1399624",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1399624",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1399624"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:16:29-06:00"
+   "checked_at": "2026-12-10T18:19:21-06:00"
   },
   {
    "name": "Jack & Harry's",
@@ -717,15 +713,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1333783",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1333783",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1333783",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1333783",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1333783",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1333783",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1333783"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:16:36-06:00"
+   "checked_at": "2026-12-10T18:19:51-06:00"
   },
   {
    "name": "Nonna Restaurant",
@@ -741,23 +737,17 @@
    "notes": "Resy slug: nonna-tx. Resy listing 'Nonna | Tabu' is at 4115 Lomo Alto Dr with phone +1 214-521-1800, matching Nonna (Tabu appears to be its bar). OpenTable says not on its network. Official site nonnadallas.com failed TLS for us, so the booking link was not confirmed on the site itself.",
    "slots": {
     "2026-12-10": [
-     "5:00 PM",
-     "5:15 PM",
-     "5:30 PM",
      "7:30 PM",
      "8:00 PM",
      "8:30 PM"
     ],
     "2026-12-11": [
-     "5:00 PM",
      "8:30 PM",
      "10:00 PM"
     ],
     "2026-12-12": [
-     "8:00 PM",
+     "7:30 PM",
      "8:30 PM",
-     "9:00 PM",
-     "9:45 PM",
      "10:00 PM"
     ],
     "2026-12-13": [],
@@ -806,15 +796,15 @@
    "day_notes": {
     "2026-12-13": "closed"
    },
-   "checked_at": "2026-12-10T09:30:06-06:00",
+   "checked_at": "2026-12-10T18:12:47-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T09:30:06-06:00",
-    "2026-12-11": "2026-12-10T09:30:06-06:00",
-    "2026-12-12": "2026-12-10T09:30:06-06:00",
-    "2026-12-13": "2026-12-10T09:30:06-06:00",
-    "2026-12-14": "2026-12-10T09:30:06-06:00",
-    "2026-12-15": "2026-12-10T09:30:06-06:00",
-    "2026-12-16": "2026-12-10T09:30:06-06:00"
+    "2026-12-10": "2026-12-10T18:12:47-06:00",
+    "2026-12-11": "2026-12-10T18:12:47-06:00",
+    "2026-12-12": "2026-12-10T18:12:47-06:00",
+    "2026-12-13": "2026-12-10T18:12:47-06:00",
+    "2026-12-14": "2026-12-10T18:12:47-06:00",
+    "2026-12-15": "2026-12-10T18:12:47-06:00",
+    "2026-12-16": "2026-12-10T18:12:47-06:00"
    }
   },
   {
@@ -848,7 +838,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "call",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Fachini",
@@ -864,7 +854,10 @@
    "notes": "Resy slug: fachini. Official site embeds Resy widget venueId 68065. Highland Park Village.",
    "slots": {
     "2026-12-10": [],
-    "2026-12-11": [],
+    "2026-12-11": [
+     "9:15 PM",
+     "9:30 PM"
+    ],
     "2026-12-12": [],
     "2026-12-13": [],
     "2026-12-14": [
@@ -872,14 +865,13 @@
      "8:15 PM"
     ],
     "2026-12-15": [
-     "8:00 PM",
      "8:15 PM"
     ],
     "2026-12-16": []
    },
    "status": {
     "2026-12-10": "none",
-    "2026-12-11": "none",
+    "2026-12-11": "ok",
     "2026-12-12": "none",
     "2026-12-13": "none",
     "2026-12-14": "ok",
@@ -888,22 +880,17 @@
    },
    "day_notes": {
     "2026-12-10": "closed",
-    "2026-12-13": "sold-out",
-    "2026-12-11": "stale: last good check 12-10 05:05",
-    "2026-12-12": "stale: last good check 12-10 05:05",
-    "2026-12-14": "stale: last good check 12-10 05:05",
-    "2026-12-15": "stale: last good check 12-10 05:05",
-    "2026-12-16": "stale: last good check 12-10 05:05"
+    "2026-12-13": "sold-out"
    },
-   "checked_at": "2026-12-10T09:32:23-06:00",
+   "checked_at": "2026-12-10T18:13:01-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T09:32:23-06:00",
-    "2026-12-11": "2026-12-10T05:05:23-06:00",
-    "2026-12-12": "2026-12-10T05:05:23-06:00",
-    "2026-12-13": "2026-12-10T09:32:23-06:00",
-    "2026-12-14": "2026-12-10T05:05:23-06:00",
-    "2026-12-15": "2026-12-10T05:05:23-06:00",
-    "2026-12-16": "2026-12-10T05:05:23-06:00"
+    "2026-12-10": "2026-12-10T18:13:01-06:00",
+    "2026-12-11": "2026-12-10T18:13:01-06:00",
+    "2026-12-12": "2026-12-10T18:13:01-06:00",
+    "2026-12-13": "2026-12-10T18:13:01-06:00",
+    "2026-12-14": "2026-12-10T18:13:01-06:00",
+    "2026-12-15": "2026-12-10T18:13:01-06:00",
+    "2026-12-16": "2026-12-10T18:13:01-06:00"
    }
   },
   {
@@ -928,15 +915,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1048966",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1048966",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1048966",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1048966",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1048966",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1048966",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.opentable.com/restaurant/profile/1048966"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:16:41-06:00"
+   "checked_at": "2026-12-10T18:20:19-06:00"
   },
   {
    "name": "Al Biernat's",
@@ -960,15 +947,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/5243",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/5243",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/5243",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/5243",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/5243",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/5243",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/5243"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:17:16-06:00"
+   "checked_at": "2026-12-10T18:20:45-06:00"
   },
   {
    "name": "il Bracco",
@@ -992,15 +979,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1238083",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1238083",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1238083",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1238083",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1238083",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1238083",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1238083"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:17:22-06:00"
+   "checked_at": "2026-12-10T18:21:14-06:00"
   },
   {
    "name": "El Molino",
@@ -1024,15 +1011,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1373644",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1373644",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1373644",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1373644",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1373644",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1373644",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1373644"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:17:28-06:00"
+   "checked_at": "2026-12-10T18:21:44-06:00"
   },
   {
    "name": "The Honor Bar",
@@ -1065,7 +1052,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Hillstone",
@@ -1098,7 +1085,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Quarter Acre",
@@ -1122,15 +1109,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1259206",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1259206",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1259206",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1259206",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1259206",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1259206",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1259206"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:17:34-06:00"
+   "checked_at": "2026-12-10T18:22:11-06:00"
   },
   {
    "name": "Las Palmas Tex-Mex",
@@ -1172,24 +1159,20 @@
     "2026-12-15": "ok",
     "2026-12-16": "ok"
    },
-   "checked_at": "2026-12-10T09:33:36-06:00",
-   "good_at": {
-    "2026-12-10": "2026-12-10T05:05:38-06:00",
-    "2026-12-11": "2026-12-10T05:05:38-06:00",
-    "2026-12-12": "2026-12-10T05:05:38-06:00",
-    "2026-12-13": "2026-12-10T05:05:38-06:00",
-    "2026-12-14": "2026-12-10T05:05:38-06:00",
-    "2026-12-15": "2026-12-10T05:05:38-06:00",
-    "2026-12-16": "2026-12-10T05:05:38-06:00"
-   },
    "day_notes": {
-    "2026-12-10": "stale: last good check 12-10 05:05",
-    "2026-12-11": "stale: last good check 12-10 05:05",
-    "2026-12-12": "stale: last good check 12-10 05:05",
-    "2026-12-13": "stale: last good check 12-10 05:05",
-    "2026-12-14": "stale: last good check 12-10 05:05",
-    "2026-12-15": "stale: last good check 12-10 05:05",
-    "2026-12-16": "stale: last good check 12-10 05:05"
+    "2026-12-10": "sold-out",
+    "2026-12-11": "sold-out",
+    "2026-12-12": "sold-out"
+   },
+   "checked_at": "2026-12-10T18:13:12-06:00",
+   "good_at": {
+    "2026-12-10": "2026-12-10T18:13:12-06:00",
+    "2026-12-11": "2026-12-10T18:13:12-06:00",
+    "2026-12-12": "2026-12-10T18:13:12-06:00",
+    "2026-12-13": "2026-12-10T18:13:12-06:00",
+    "2026-12-14": "2026-12-10T18:13:12-06:00",
+    "2026-12-15": "2026-12-10T18:13:12-06:00",
+    "2026-12-16": "2026-12-10T18:13:12-06:00"
    }
   },
   {
@@ -1222,24 +1205,19 @@
     "2026-12-15": "none",
     "2026-12-16": "none"
    },
-   "checked_at": "2026-12-10T10:17:41-06:00",
-   "good_at": {
-    "2026-12-10": "2026-12-10T05:15:07-06:00",
-    "2026-12-11": "2026-12-10T05:15:07-06:00",
-    "2026-12-12": "2026-12-10T05:15:07-06:00",
-    "2026-12-13": "2026-12-10T05:15:07-06:00",
-    "2026-12-14": "2026-12-10T05:15:07-06:00",
-    "2026-12-15": "2026-12-10T05:15:07-06:00",
-    "2026-12-16": "2026-12-10T05:15:07-06:00"
-   },
    "day_notes": {
-    "2026-12-10": "stale: last good check 12-10 05:15",
-    "2026-12-11": "stale: last good check 12-10 05:15",
-    "2026-12-12": "stale: last good check 12-10 05:15",
-    "2026-12-13": "stale: last good check 12-10 05:15",
-    "2026-12-14": "stale: last good check 12-10 05:15",
-    "2026-12-15": "stale: last good check 12-10 05:15",
-    "2026-12-16": "stale: last good check 12-10 05:15"
+    "2026-12-13": "not on calendar",
+    "2026-12-14": "not on calendar"
+   },
+   "checked_at": "2026-12-10T18:22:24-06:00",
+   "good_at": {
+    "2026-12-10": "2026-12-10T18:22:24-06:00",
+    "2026-12-11": "2026-12-10T18:22:24-06:00",
+    "2026-12-12": "2026-12-10T18:22:24-06:00",
+    "2026-12-13": "2026-12-10T18:22:24-06:00",
+    "2026-12-14": "2026-12-10T18:22:24-06:00",
+    "2026-12-15": "2026-12-10T18:22:24-06:00",
+    "2026-12-16": "2026-12-10T18:22:24-06:00"
    }
   },
   {
@@ -1256,7 +1234,6 @@
    "notes": "Official site and Adolphus page both link to SevenRooms (older press said Tock; now SevenRooms). Omakase $165pp + 20% service charge; 10 seats; seatings 5:00, 7:15, 9:30 PM nightly; arrive 30 min early for pre-dinner experience. Full $165pp charged for cancellations <48h (card hold, not shown as prepaid). Releases historically 1st of month at noon for following month. 8th floor of The Adolphus, 1321 Commerce St.",
    "slots": {
     "2026-12-10": [
-     "5:00 PM",
      "9:30 PM"
     ],
     "2026-12-11": [
@@ -1291,15 +1268,15 @@
     "2026-12-15": "ok",
     "2026-12-16": "ok"
    },
-   "checked_at": "2026-12-10T10:07:53-06:00",
+   "checked_at": "2026-12-10T18:15:08-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T10:07:53-06:00",
-    "2026-12-11": "2026-12-10T10:07:53-06:00",
-    "2026-12-12": "2026-12-10T10:07:53-06:00",
-    "2026-12-13": "2026-12-10T10:07:53-06:00",
-    "2026-12-14": "2026-12-10T10:07:53-06:00",
-    "2026-12-15": "2026-12-10T10:07:53-06:00",
-    "2026-12-16": "2026-12-10T10:07:53-06:00"
+    "2026-12-10": "2026-12-10T18:15:08-06:00",
+    "2026-12-11": "2026-12-10T18:15:08-06:00",
+    "2026-12-12": "2026-12-10T18:15:08-06:00",
+    "2026-12-13": "2026-12-10T18:15:08-06:00",
+    "2026-12-14": "2026-12-10T18:15:08-06:00",
+    "2026-12-15": "2026-12-10T18:15:08-06:00",
+    "2026-12-16": "2026-12-10T18:15:08-06:00"
    }
   },
   {
@@ -1316,7 +1293,6 @@
    "notes": "Resy slug: sushi-bar-dallas. Official location page 'Reserve on Resy'. 12-seat omakase counter, 17 courses, $185/pp before supplements/alcohol/tax + 22% service charge (Resy need-to-know). Seatings begin 5pm nightly (fixed seating times not listed). 2111/2115 Jackson St, East Quarter. Resy party 1-8. Old OpenTable listing exists but site points to Resy.",
    "slots": {
     "2026-12-10": [
-     "5:30 PM",
      "7:45 PM"
     ],
     "2026-12-11": [
@@ -1349,20 +1325,19 @@
     "2026-12-15": "none",
     "2026-12-16": "ok"
    },
-   "checked_at": "2026-12-10T09:52:50-06:00",
-   "good_at": {
-    "2026-12-10": "2026-12-10T05:05:53-06:00",
-    "2026-12-11": "2026-12-10T05:05:53-06:00",
-    "2026-12-12": "2026-12-10T05:05:53-06:00",
-    "2026-12-13": "2026-12-10T09:52:50-06:00",
-    "2026-12-14": "2026-12-10T09:52:50-06:00",
-    "2026-12-15": "2026-12-10T09:52:50-06:00",
-    "2026-12-16": "2026-12-10T09:52:50-06:00"
-   },
    "day_notes": {
-    "2026-12-10": "stale: last good check 12-10 05:05",
-    "2026-12-11": "stale: last good check 12-10 05:05",
-    "2026-12-12": "stale: last good check 12-10 05:05"
+    "2026-12-14": "closed",
+    "2026-12-15": "closed"
+   },
+   "checked_at": "2026-12-10T18:13:25-06:00",
+   "good_at": {
+    "2026-12-10": "2026-12-10T18:13:25-06:00",
+    "2026-12-11": "2026-12-10T18:13:25-06:00",
+    "2026-12-12": "2026-12-10T18:13:25-06:00",
+    "2026-12-13": "2026-12-10T18:13:25-06:00",
+    "2026-12-14": "2026-12-10T18:13:25-06:00",
+    "2026-12-15": "2026-12-10T18:13:25-06:00",
+    "2026-12-16": "2026-12-10T18:13:25-06:00"
    }
   },
   {
@@ -1379,12 +1354,6 @@
    "notes": "Resy slug: casa-brasa. 8111 Preston Rd. Official site links Resy casa-brasa (also a separate Resy listing for its Kamilla Lounge).",
    "slots": {
     "2026-12-10": [
-     "5:00 PM",
-     "5:15 PM",
-     "5:30 PM",
-     "5:45 PM",
-     "6:00 PM",
-     "6:15 PM",
      "6:45 PM",
      "7:15 PM",
      "7:30 PM",
@@ -1403,6 +1372,10 @@
      "5:00 PM",
      "5:15 PM",
      "5:30 PM",
+     "5:45 PM",
+     "6:00 PM",
+     "6:30 PM",
+     "6:45 PM",
      "8:15 PM",
      "8:45 PM",
      "9:00 PM",
@@ -1416,7 +1389,6 @@
      "5:15 PM",
      "5:45 PM",
      "6:00 PM",
-     "8:15 PM",
      "8:45 PM",
      "9:00 PM",
      "9:15 PM",
@@ -1433,7 +1405,6 @@
      "6:15 PM",
      "6:30 PM",
      "6:45 PM",
-     "7:00 PM",
      "7:15 PM",
      "7:30 PM",
      "7:45 PM",
@@ -1519,15 +1490,15 @@
     "2026-12-15": "ok",
     "2026-12-16": "ok"
    },
-   "checked_at": "2026-12-10T09:57:03-06:00",
+   "checked_at": "2026-12-10T18:13:43-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T09:57:03-06:00",
-    "2026-12-11": "2026-12-10T09:57:03-06:00",
-    "2026-12-12": "2026-12-10T09:57:03-06:00",
-    "2026-12-13": "2026-12-10T09:57:03-06:00",
-    "2026-12-14": "2026-12-10T09:57:03-06:00",
-    "2026-12-15": "2026-12-10T09:57:03-06:00",
-    "2026-12-16": "2026-12-10T09:57:03-06:00"
+    "2026-12-10": "2026-12-10T18:13:43-06:00",
+    "2026-12-11": "2026-12-10T18:13:43-06:00",
+    "2026-12-12": "2026-12-10T18:13:43-06:00",
+    "2026-12-13": "2026-12-10T18:13:43-06:00",
+    "2026-12-14": "2026-12-10T18:13:43-06:00",
+    "2026-12-15": "2026-12-10T18:13:43-06:00",
+    "2026-12-16": "2026-12-10T18:13:43-06:00"
    }
   },
   {
@@ -1552,15 +1523,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/4525",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/4525",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/4525",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/4525",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/4525",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/4525",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/4525"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:17:41-06:00"
+   "checked_at": "2026-12-10T18:22:46-06:00"
   },
   {
    "name": "M\u0100BO",
@@ -1584,15 +1555,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1363519",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1363519",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1363519",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1363519",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1363519",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1363519",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1363519"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:17:48-06:00"
+   "checked_at": "2026-12-10T18:23:15-06:00"
   },
   {
    "name": "Sushi Kozy",
@@ -1616,15 +1587,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1427938",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1427938",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1427938",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1427938",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1427938",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1427938",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1427938"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:17:56-06:00"
+   "checked_at": "2026-12-10T18:23:44-06:00"
   },
   {
    "name": "Carbone Dallas",
@@ -1640,13 +1611,6 @@
    "notes": "Resy slug: carbone-dallas. Official site links Resy carbone-dallas. Historically releases 30 days ahead at 9 AM. Some directories mention OpenTable (that's likely sister Carbone Vino, Resy 59954 / OT) - site says Resy.",
    "slots": {
     "2026-12-10": [
-     "5:00 PM",
-     "5:15 PM",
-     "5:30 PM",
-     "5:45 PM",
-     "6:00 PM",
-     "6:15 PM",
-     "7:15 PM",
      "7:30 PM",
      "7:45 PM",
      "8:00 PM",
@@ -1664,6 +1628,9 @@
      "5:15 PM",
      "5:30 PM",
      "6:15 PM",
+     "7:00 PM",
+     "7:15 PM",
+     "8:00 PM",
      "9:00 PM",
      "9:15 PM",
      "9:30 PM",
@@ -1671,6 +1638,8 @@
      "10:00 PM"
     ],
     "2026-12-12": [
+     "9:30 PM",
+     "9:45 PM",
      "10:00 PM"
     ],
     "2026-12-13": [
@@ -1678,7 +1647,11 @@
      "5:15 PM",
      "5:30 PM",
      "5:45 PM",
+     "6:00 PM",
      "6:15 PM",
+     "6:30 PM",
+     "6:45 PM",
+     "7:00 PM",
      "7:15 PM",
      "7:45 PM",
      "8:00 PM",
@@ -1761,15 +1734,15 @@
     "2026-12-15": "ok",
     "2026-12-16": "ok"
    },
-   "checked_at": "2026-12-10T09:57:19-06:00",
+   "checked_at": "2026-12-10T18:14:01-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T09:57:19-06:00",
-    "2026-12-11": "2026-12-10T09:57:19-06:00",
-    "2026-12-12": "2026-12-10T09:57:19-06:00",
-    "2026-12-13": "2026-12-10T09:57:19-06:00",
-    "2026-12-14": "2026-12-10T09:57:19-06:00",
-    "2026-12-15": "2026-12-10T09:57:19-06:00",
-    "2026-12-16": "2026-12-10T09:57:19-06:00"
+    "2026-12-10": "2026-12-10T18:14:01-06:00",
+    "2026-12-11": "2026-12-10T18:14:01-06:00",
+    "2026-12-12": "2026-12-10T18:14:01-06:00",
+    "2026-12-13": "2026-12-10T18:14:01-06:00",
+    "2026-12-14": "2026-12-10T18:14:01-06:00",
+    "2026-12-15": "2026-12-10T18:14:01-06:00",
+    "2026-12-16": "2026-12-10T18:14:01-06:00"
    }
   },
   {
@@ -1794,15 +1767,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/266485",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/266485",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/266485",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/266485",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/266485",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/266485",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/266485"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:18:47-06:00"
+   "checked_at": "2026-12-10T18:24:13-06:00"
   },
   {
    "name": "Ol\u014dy\u014d",
@@ -1817,12 +1790,7 @@
    "hood": "Peak's Suburban Addition",
    "notes": "Resy slug: oloyo. Resy venue at 4422 Gaston Ave; opening announcements and Resy's own blog say reservations are on Resy, released 21 days out at 10 AM. 23 seats. No official website found (Instagram only).",
    "slots": {
-    "2026-12-10": [
-     "5:00 PM",
-     "5:30 PM",
-     "9:00 PM",
-     "9:30 PM"
-    ],
+    "2026-12-10": [],
     "2026-12-11": [
      "5:00 PM",
      "9:30 PM",
@@ -1850,7 +1818,7 @@
     ]
    },
    "status": {
-    "2026-12-10": "ok",
+    "2026-12-10": "none",
     "2026-12-11": "ok",
     "2026-12-12": "ok",
     "2026-12-13": "none",
@@ -1859,18 +1827,19 @@
     "2026-12-16": "ok"
    },
    "day_notes": {
+    "2026-12-10": "sold-out",
     "2026-12-13": "closed",
     "2026-12-14": "closed"
    },
-   "checked_at": "2026-12-10T09:57:31-06:00",
+   "checked_at": "2026-12-10T18:14:12-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T09:57:31-06:00",
-    "2026-12-11": "2026-12-10T09:57:31-06:00",
-    "2026-12-12": "2026-12-10T09:57:31-06:00",
-    "2026-12-13": "2026-12-10T09:57:31-06:00",
-    "2026-12-14": "2026-12-10T09:57:31-06:00",
-    "2026-12-15": "2026-12-10T09:57:31-06:00",
-    "2026-12-16": "2026-12-10T09:57:31-06:00"
+    "2026-12-10": "2026-12-10T18:14:12-06:00",
+    "2026-12-11": "2026-12-10T18:14:12-06:00",
+    "2026-12-12": "2026-12-10T18:14:12-06:00",
+    "2026-12-13": "2026-12-10T18:14:12-06:00",
+    "2026-12-14": "2026-12-10T18:14:12-06:00",
+    "2026-12-15": "2026-12-10T18:14:12-06:00",
+    "2026-12-16": "2026-12-10T18:14:12-06:00"
    }
   },
   {
@@ -1895,15 +1864,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/730429",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/730429",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/730429",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/730429",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/730429",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/730429",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/730429"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:18:54-06:00"
+   "checked_at": "2026-12-10T18:24:44-06:00"
   },
   {
    "name": "Tango Room",
@@ -1919,29 +1888,17 @@
    "notes": "Resy slug: tango-room. Official site links Resy tango-room. Same building as Carbone (1617 Hi Line Dr).",
    "slots": {
     "2026-12-10": [
-     "5:00 PM",
-     "5:15 PM",
-     "5:30 PM",
-     "5:45 PM",
-     "6:00 PM",
-     "6:30 PM",
-     "6:45 PM",
-     "7:15 PM",
      "8:45 PM",
      "9:00 PM",
      "9:15 PM",
      "9:30 PM"
     ],
     "2026-12-11": [
-     "5:00 PM",
      "9:30 PM",
      "9:45 PM",
      "10:00 PM"
     ],
     "2026-12-12": [
-     "5:00 PM",
-     "5:15 PM",
-     "5:30 PM",
      "8:15 PM",
      "8:45 PM",
      "9:00 PM",
@@ -1996,15 +1953,15 @@
     "2026-12-13": "closed",
     "2026-12-14": "closed"
    },
-   "checked_at": "2026-12-10T09:57:43-06:00",
+   "checked_at": "2026-12-10T18:14:24-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T09:57:43-06:00",
-    "2026-12-11": "2026-12-10T09:57:43-06:00",
-    "2026-12-12": "2026-12-10T09:57:43-06:00",
-    "2026-12-13": "2026-12-10T09:57:43-06:00",
-    "2026-12-14": "2026-12-10T09:57:43-06:00",
-    "2026-12-15": "2026-12-10T09:57:43-06:00",
-    "2026-12-16": "2026-12-10T09:57:43-06:00"
+    "2026-12-10": "2026-12-10T18:14:24-06:00",
+    "2026-12-11": "2026-12-10T18:14:24-06:00",
+    "2026-12-12": "2026-12-10T18:14:24-06:00",
+    "2026-12-13": "2026-12-10T18:14:24-06:00",
+    "2026-12-14": "2026-12-10T18:14:24-06:00",
+    "2026-12-15": "2026-12-10T18:14:24-06:00",
+    "2026-12-16": "2026-12-10T18:14:24-06:00"
    }
   },
   {
@@ -2021,16 +1978,13 @@
    "notes": "Resy slug: lions-den. Website links to Resy lions-den; Resy venue id 94984 confirmed via API.",
    "slots": {
     "2026-12-10": [
-     "5:00 PM",
-     "5:30 PM",
-     "8:30 PM",
-     "9:00 PM",
      "9:30 PM"
     ],
     "2026-12-11": [],
     "2026-12-12": [],
     "2026-12-13": [
      "5:00 PM",
+     "6:30 PM",
      "7:30 PM",
      "8:00 PM",
      "8:30 PM",
@@ -2050,7 +2004,7 @@
     "2026-12-15": [
      "5:00 PM",
      "5:30 PM",
-     "6:30 PM",
+     "6:00 PM",
      "7:30 PM",
      "8:00 PM",
      "8:30 PM",
@@ -2076,15 +2030,15 @@
     "2026-12-15": "ok",
     "2026-12-16": "ok"
    },
-   "checked_at": "2026-12-10T10:07:27-06:00",
+   "checked_at": "2026-12-10T18:14:41-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T10:07:27-06:00",
-    "2026-12-11": "2026-12-10T10:07:27-06:00",
-    "2026-12-12": "2026-12-10T10:07:27-06:00",
-    "2026-12-13": "2026-12-10T10:07:27-06:00",
-    "2026-12-14": "2026-12-10T10:07:27-06:00",
-    "2026-12-15": "2026-12-10T10:07:27-06:00",
-    "2026-12-16": "2026-12-10T10:07:27-06:00"
+    "2026-12-10": "2026-12-10T18:14:41-06:00",
+    "2026-12-11": "2026-12-10T18:14:41-06:00",
+    "2026-12-12": "2026-12-10T18:14:41-06:00",
+    "2026-12-13": "2026-12-10T18:14:41-06:00",
+    "2026-12-14": "2026-12-10T18:14:41-06:00",
+    "2026-12-15": "2026-12-10T18:14:41-06:00",
+    "2026-12-16": "2026-12-10T18:14:41-06:00"
    }
   },
   {
@@ -2101,10 +2055,7 @@
    "notes": "Official Uchiba Dallas page links to SevenRooms slug 'uchiba' (multi-venue search with Uchi Dallas/Uchiko Plano). A Resy listing exists (id 93008, uchiba-dallas) but the site uses SevenRooms. Takes reservations and welcomes walk-ins. 2817 Maple Ave (upstairs from Uchi).",
    "slots": {
     "2026-12-10": [
-     "5:00 PM",
-     "5:15 PM",
-     "6:00 PM",
-     "7:15 PM",
+     "7:00 PM",
      "7:30 PM",
      "7:45 PM",
      "8:00 PM",
@@ -2120,6 +2071,7 @@
      "5:00 PM",
      "5:15 PM",
      "5:30 PM",
+     "6:00 PM",
      "8:00 PM",
      "8:15 PM",
      "8:30 PM",
@@ -2141,7 +2093,6 @@
      "8:00 PM",
      "8:15 PM",
      "8:45 PM",
-     "9:00 PM",
      "9:15 PM",
      "9:30 PM",
      "9:45 PM",
@@ -2150,7 +2101,6 @@
     "2026-12-13": [
      "5:00 PM",
      "5:15 PM",
-     "5:30 PM",
      "5:45 PM",
      "6:00 PM",
      "6:30 PM",
@@ -2244,15 +2194,15 @@
     "2026-12-15": "ok",
     "2026-12-16": "ok"
    },
-   "checked_at": "2026-12-10T10:14:18-06:00",
+   "checked_at": "2026-12-10T18:15:17-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T10:14:18-06:00",
-    "2026-12-11": "2026-12-10T10:14:18-06:00",
-    "2026-12-12": "2026-12-10T10:14:18-06:00",
-    "2026-12-13": "2026-12-10T10:14:18-06:00",
-    "2026-12-14": "2026-12-10T10:14:18-06:00",
-    "2026-12-15": "2026-12-10T10:14:18-06:00",
-    "2026-12-16": "2026-12-10T10:14:18-06:00"
+    "2026-12-10": "2026-12-10T18:15:17-06:00",
+    "2026-12-11": "2026-12-10T18:15:17-06:00",
+    "2026-12-12": "2026-12-10T18:15:17-06:00",
+    "2026-12-13": "2026-12-10T18:15:17-06:00",
+    "2026-12-14": "2026-12-10T18:15:17-06:00",
+    "2026-12-15": "2026-12-10T18:15:17-06:00",
+    "2026-12-16": "2026-12-10T18:15:17-06:00"
    }
   },
   {
@@ -2286,7 +2236,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Namo",
@@ -2310,15 +2260,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1120699",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1120699",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1120699",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1120699",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1120699",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1120699",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1120699"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:19:02-06:00"
+   "checked_at": "2026-12-10T18:25:14-06:00"
   },
   {
    "name": "Koryo Korean BBQ",
@@ -2351,7 +2301,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Nick & Sam's",
@@ -2375,15 +2325,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/26161",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/26161",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/26161",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/26161",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/26161",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/26161",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/26161"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:19:09-06:00"
+   "checked_at": "2026-12-10T18:25:43-06:00"
   },
   {
    "name": "Yujo",
@@ -2407,15 +2357,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1511890",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1511890",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1511890",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1511890",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1511890",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1511890",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1511890"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:19:13-06:00"
+   "checked_at": "2026-12-10T18:26:12-06:00"
   },
   {
    "name": "Bar Colette",
@@ -2439,15 +2389,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1371412",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1371412",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1371412",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1371412",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1371412",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1371412",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1371412"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:19:20-06:00"
+   "checked_at": "2026-12-10T18:26:41-06:00"
   },
   {
    "name": "Vintage Wine Bar",
@@ -2480,7 +2430,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Ayahuasca Cantina",
@@ -2496,12 +2446,6 @@
    "notes": "Resy slug: xaman-cafe. Speakeasy at the back of Xam\u00e1n Caf\u00e9 (334 W Jefferson Blvd). Its page on the Xaman site uses a Resy widget for venueId 59115 ('Xaman Cafe'); the Resy venue's own URL points to /ayahuasca. Also bookable by phone. Full dinner menu Fri/Sat.",
    "slots": {
     "2026-12-10": [
-     "5:00 PM",
-     "5:15 PM",
-     "5:30 PM",
-     "5:45 PM",
-     "6:00 PM",
-     "6:15 PM",
      "6:45 PM",
      "7:00 PM",
      "7:15 PM",
@@ -2514,8 +2458,6 @@
      "9:00 PM"
     ],
     "2026-12-11": [
-     "5:30 PM",
-     "6:00 PM",
      "6:30 PM",
      "7:00 PM",
      "7:30 PM",
@@ -2530,6 +2472,7 @@
      "5:30 PM",
      "6:00 PM",
      "6:30 PM",
+     "7:30 PM",
      "8:00 PM",
      "8:30 PM",
      "9:00 PM",
@@ -2573,15 +2516,15 @@
     "2026-12-14": "sold-out",
     "2026-12-15": "sold-out"
    },
-   "checked_at": "2026-12-10T10:07:36-06:00",
+   "checked_at": "2026-12-10T18:14:51-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T10:07:36-06:00",
-    "2026-12-11": "2026-12-10T10:07:36-06:00",
-    "2026-12-12": "2026-12-10T10:07:36-06:00",
-    "2026-12-13": "2026-12-10T10:07:36-06:00",
-    "2026-12-14": "2026-12-10T10:07:36-06:00",
-    "2026-12-15": "2026-12-10T10:07:36-06:00",
-    "2026-12-16": "2026-12-10T10:07:36-06:00"
+    "2026-12-10": "2026-12-10T18:14:51-06:00",
+    "2026-12-11": "2026-12-10T18:14:51-06:00",
+    "2026-12-12": "2026-12-10T18:14:51-06:00",
+    "2026-12-13": "2026-12-10T18:14:51-06:00",
+    "2026-12-14": "2026-12-10T18:14:51-06:00",
+    "2026-12-15": "2026-12-10T18:14:51-06:00",
+    "2026-12-16": "2026-12-10T18:14:51-06:00"
    }
   },
   {
@@ -2615,7 +2558,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Marlowe Lounge",
@@ -2635,7 +2578,9 @@
      "9:30 PM",
      "9:45 PM"
     ],
-    "2026-12-11": [],
+    "2026-12-11": [
+     "6:15 PM"
+    ],
     "2026-12-12": [],
     "2026-12-13": [],
     "2026-12-14": [],
@@ -2656,22 +2601,22 @@
    },
    "status": {
     "2026-12-10": "ok",
-    "2026-12-11": "none",
+    "2026-12-11": "ok",
     "2026-12-12": "none",
     "2026-12-13": "none",
     "2026-12-14": "none",
     "2026-12-15": "none",
     "2026-12-16": "ok"
    },
-   "checked_at": "2026-12-10T10:14:26-06:00",
+   "checked_at": "2026-12-10T18:15:26-06:00",
    "good_at": {
-    "2026-12-10": "2026-12-10T10:14:26-06:00",
-    "2026-12-11": "2026-12-10T10:14:26-06:00",
-    "2026-12-12": "2026-12-10T10:14:26-06:00",
-    "2026-12-13": "2026-12-10T10:14:26-06:00",
-    "2026-12-14": "2026-12-10T10:14:26-06:00",
-    "2026-12-15": "2026-12-10T10:14:26-06:00",
-    "2026-12-16": "2026-12-10T10:14:26-06:00"
+    "2026-12-10": "2026-12-10T18:15:26-06:00",
+    "2026-12-11": "2026-12-10T18:15:26-06:00",
+    "2026-12-12": "2026-12-10T18:15:26-06:00",
+    "2026-12-13": "2026-12-10T18:15:26-06:00",
+    "2026-12-14": "2026-12-10T18:15:26-06:00",
+    "2026-12-15": "2026-12-10T18:15:26-06:00",
+    "2026-12-16": "2026-12-10T18:15:26-06:00"
    }
   },
   {
@@ -2705,7 +2650,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Mike's Gemini Twin Lounge",
@@ -2738,7 +2683,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "The Mansion Bar",
@@ -2771,7 +2716,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "call",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Apothecary",
@@ -2787,16 +2732,6 @@
    "notes": "Bar (now at 1920/1922 Greenville, split into Archive + Alchemy rooms). Official /reservations links exploretock.com/apothecary. Tock reservations, reportedly small ($10) deposits, not prepaid tickets; some seats held for walk-ins. 2-hr limit for 3+ during busy times; 21+. Separate Tock 'apothecary-golden-hour' exists for happy hour.",
    "slots": {
     "2026-12-10": [
-     "5:00 PM",
-     "5:15 PM",
-     "5:30 PM",
-     "5:45 PM",
-     "6:00 PM",
-     "6:15 PM",
-     "6:30 PM",
-     "6:45 PM",
-     "7:00 PM",
-     "7:15 PM",
      "7:30 PM",
      "7:45 PM",
      "8:00 PM",
@@ -2935,24 +2870,18 @@
     "2026-12-15": "ok",
     "2026-12-16": "ok"
    },
-   "checked_at": "2026-12-10T10:19:26-06:00",
-   "good_at": {
-    "2026-12-10": "2026-12-10T05:19:48-06:00",
-    "2026-12-11": "2026-12-10T05:19:48-06:00",
-    "2026-12-12": "2026-12-10T05:19:48-06:00",
-    "2026-12-13": "2026-12-10T05:19:48-06:00",
-    "2026-12-14": "2026-12-10T05:19:48-06:00",
-    "2026-12-15": "2026-12-10T05:19:48-06:00",
-    "2026-12-16": "2026-12-10T05:19:48-06:00"
-   },
    "day_notes": {
-    "2026-12-10": "stale: last good check 12-10 05:19",
-    "2026-12-11": "stale: last good check 12-10 05:19",
-    "2026-12-12": "stale: last good check 12-10 05:19",
-    "2026-12-13": "stale: last good check 12-10 05:19",
-    "2026-12-14": "stale: last good check 12-10 05:19",
-    "2026-12-15": "stale: last good check 12-10 05:19",
-    "2026-12-16": "stale: last good check 12-10 05:19"
+    "2026-12-14": "not on calendar"
+   },
+   "checked_at": "2026-12-10T18:26:50-06:00",
+   "good_at": {
+    "2026-12-10": "2026-12-10T18:26:50-06:00",
+    "2026-12-11": "2026-12-10T18:26:50-06:00",
+    "2026-12-12": "2026-12-10T18:26:50-06:00",
+    "2026-12-13": "2026-12-10T18:26:50-06:00",
+    "2026-12-14": "2026-12-10T18:26:50-06:00",
+    "2026-12-15": "2026-12-10T18:26:50-06:00",
+    "2026-12-16": "2026-12-10T18:26:50-06:00"
    }
   },
   {
@@ -2986,7 +2915,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Lounge Here",
@@ -3019,7 +2948,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "call",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "SILO",
@@ -3052,7 +2981,7 @@
     "2026-12-16": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-10T10:14:26-06:00"
+   "checked_at": "2026-12-10T18:15:26-06:00"
   },
   {
    "name": "Clifton Club Bar & Lounge",
@@ -3076,15 +3005,15 @@
     "2026-12-16": []
    },
    "status": {
-    "2026-12-10": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1292014",
-    "2026-12-11": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1292014",
-    "2026-12-12": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1292014",
-    "2026-12-13": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1292014",
-    "2026-12-14": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1292014",
-    "2026-12-15": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1292014",
-    "2026-12-16": "error:Error:Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.opentable.com/restaurant/profile/1292014"
+    "2026-12-10": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-11": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-12": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-13": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-14": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-15": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
+    "2026-12-16": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-10T10:19:26-06:00"
+   "checked_at": "2026-12-10T18:27:11-06:00"
   }
  ]
 }
