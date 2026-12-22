@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:16:16-06:00",
+ "generated_at": "2026-12-21T22:30:37-06:00",
  "party": 4,
  "city": "dallas",
  "window": {
@@ -57,7 +57,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Uchi",
@@ -72,23 +72,12 @@
    "hood": "Uptown",
    "notes": "Official Uchi site links Dallas reservations to SevenRooms (explore/uchidallas, shared search with Uchiba + Uchiko Plano). A Resy listing (id 10806, slug uchi, 2817 Maple Ave) exists but the website does not use it. Not OpenTable.",
    "slots": {
-    "2026-12-21": [
-     "7:15 PM",
-     "7:45 PM",
-     "8:00 PM",
-     "8:15 PM",
-     "8:30 PM",
-     "8:45 PM",
-     "9:00 PM",
-     "9:15 PM",
-     "9:30 PM",
-     "9:45 PM",
-     "10:00 PM"
-    ],
+    "2026-12-21": [],
     "2026-12-22": [
      "5:00 PM",
      "5:15 PM",
      "5:45 PM",
+     "6:00 PM",
      "6:15 PM",
      "6:45 PM",
      "7:00 PM",
@@ -163,7 +152,7 @@
     ]
    },
    "status": {
-    "2026-12-21": "ok",
+    "2026-12-21": "none",
     "2026-12-22": "ok",
     "2026-12-23": "ok",
     "2026-12-24": "none",
@@ -171,15 +160,15 @@
     "2026-12-26": "ok",
     "2026-12-27": "ok"
    },
-   "checked_at": "2026-12-21T17:04:15-06:00",
+   "checked_at": "2026-12-21T22:27:01-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:04:15-06:00",
-    "2026-12-22": "2026-12-21T17:04:15-06:00",
-    "2026-12-23": "2026-12-21T17:04:15-06:00",
-    "2026-12-24": "2026-12-21T17:04:15-06:00",
-    "2026-12-25": "2026-12-21T17:04:15-06:00",
-    "2026-12-26": "2026-12-21T17:04:15-06:00",
-    "2026-12-27": "2026-12-21T17:04:15-06:00"
+    "2026-12-21": "2026-12-21T22:27:01-06:00",
+    "2026-12-22": "2026-12-21T22:27:01-06:00",
+    "2026-12-23": "2026-12-21T22:27:01-06:00",
+    "2026-12-24": "2026-12-21T22:27:01-06:00",
+    "2026-12-25": "2026-12-21T22:27:01-06:00",
+    "2026-12-26": "2026-12-21T22:27:01-06:00",
+    "2026-12-27": "2026-12-21T22:27:01-06:00"
    }
   },
   {
@@ -212,7 +201,7 @@
     "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
     "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
    },
-   "checked_at": "2026-12-21T17:05:00-06:00"
+   "checked_at": "2026-12-21T22:27:51-06:00"
   },
   {
    "name": "Lucia",
@@ -253,15 +242,15 @@
     "2026-12-26": "closed",
     "2026-12-27": "closed"
    },
-   "checked_at": "2026-12-21T17:02:12-06:00",
+   "checked_at": "2026-12-21T22:24:59-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:02:12-06:00",
-    "2026-12-22": "2026-12-21T17:02:12-06:00",
-    "2026-12-23": "2026-12-21T17:02:12-06:00",
-    "2026-12-24": "2026-12-21T17:02:12-06:00",
-    "2026-12-25": "2026-12-21T17:02:12-06:00",
-    "2026-12-26": "2026-12-21T17:02:12-06:00",
-    "2026-12-27": "2026-12-21T17:02:12-06:00"
+    "2026-12-21": "2026-12-21T22:24:59-06:00",
+    "2026-12-22": "2026-12-21T22:24:59-06:00",
+    "2026-12-23": "2026-12-21T22:24:59-06:00",
+    "2026-12-24": "2026-12-21T22:24:59-06:00",
+    "2026-12-25": "2026-12-21T22:24:59-06:00",
+    "2026-12-26": "2026-12-21T22:24:59-06:00",
+    "2026-12-27": "2026-12-21T22:24:59-06:00"
    }
   },
   {
@@ -286,15 +275,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:Page.wait_for_function: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:Page.wait_for_function: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:Page.wait_for_function: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:Page.wait_for_function: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:Page.wait_for_function: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:Page.wait_for_function: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:Page.wait_for_function: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:05:26-06:00"
+   "checked_at": "2026-12-21T22:28:08-06:00"
   },
   {
    "name": "Naminohana",
@@ -327,7 +316,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "St. Martin's Wine Bistro",
@@ -342,22 +331,19 @@
    "hood": "Old East Dallas",
    "notes": "Resy slug: st-martins. Official site links to Resy st-martins. Resy venue: 4223 Bryan St, Old East Dallas.",
    "slots": {
-    "2026-12-21": [
-     "7:00 PM",
-     "7:15 PM",
-     "7:30 PM",
-     "7:45 PM",
-     "8:00 PM",
-     "8:15 PM",
+    "2026-12-21": [],
+    "2026-12-22": [
+     "5:00 PM",
+     "5:15 PM",
+     "5:30 PM",
      "8:30 PM",
      "8:45 PM",
      "9:00 PM"
     ],
-    "2026-12-22": [
-     "8:45 PM",
-     "9:00 PM"
-    ],
     "2026-12-23": [
+     "8:00 PM",
+     "8:15 PM",
+     "8:30 PM",
      "8:45 PM",
      "9:00 PM"
     ],
@@ -402,7 +388,7 @@
     ]
    },
    "status": {
-    "2026-12-21": "ok",
+    "2026-12-21": "none",
     "2026-12-22": "ok",
     "2026-12-23": "ok",
     "2026-12-24": "none",
@@ -411,17 +397,18 @@
     "2026-12-27": "ok"
    },
    "day_notes": {
+    "2026-12-21": "sold-out",
     "2026-12-24": "sold-out"
    },
-   "checked_at": "2026-12-21T17:02:26-06:00",
+   "checked_at": "2026-12-21T22:25:11-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:02:26-06:00",
-    "2026-12-22": "2026-12-21T17:02:26-06:00",
-    "2026-12-23": "2026-12-21T17:02:26-06:00",
-    "2026-12-24": "2026-12-21T17:02:26-06:00",
-    "2026-12-25": "2026-12-21T17:02:26-06:00",
-    "2026-12-26": "2026-12-21T17:02:26-06:00",
-    "2026-12-27": "2026-12-21T17:02:26-06:00"
+    "2026-12-21": "2026-12-21T22:25:11-06:00",
+    "2026-12-22": "2026-12-21T22:25:11-06:00",
+    "2026-12-23": "2026-12-21T22:25:11-06:00",
+    "2026-12-24": "2026-12-21T22:25:11-06:00",
+    "2026-12-25": "2026-12-21T22:25:11-06:00",
+    "2026-12-26": "2026-12-21T22:25:11-06:00",
+    "2026-12-27": "2026-12-21T22:25:11-06:00"
    }
   },
   {
@@ -446,15 +433,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:05:57-06:00"
+   "checked_at": "2026-12-21T22:28:16-06:00"
   },
   {
    "name": "Stillwell's",
@@ -478,15 +465,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:06:28-06:00"
+   "checked_at": "2026-12-21T22:28:21-06:00"
   },
   {
    "name": "Nuri Steakhouse",
@@ -510,15 +497,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:06:58-06:00"
+   "checked_at": "2026-12-21T22:28:29-06:00"
   },
   {
    "name": "El Carlos Elegante",
@@ -542,15 +529,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:07:29-06:00"
+   "checked_at": "2026-12-21T22:28:37-06:00"
   },
   {
    "name": "Town Hearth",
@@ -574,15 +561,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:08:01-06:00"
+   "checked_at": "2026-12-21T22:28:42-06:00"
   },
   {
    "name": "Bar Sardine",
@@ -606,15 +593,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:08:29-06:00"
+   "checked_at": "2026-12-21T22:28:49-06:00"
   },
   {
    "name": "Jack & Harry's",
@@ -638,15 +625,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:09:01-06:00"
+   "checked_at": "2026-12-21T22:28:58-06:00"
   },
   {
    "name": "Nonna Restaurant",
@@ -661,22 +648,11 @@
    "hood": "Dallas",
    "notes": "Resy slug: nonna-tx. Resy listing 'Nonna | Tabu' is at 4115 Lomo Alto Dr with phone +1 214-521-1800, matching Nonna (Tabu appears to be its bar). OpenTable says not on its network. Official site nonnadallas.com failed TLS for us, so the booking link was not confirmed on the site itself.",
    "slots": {
-    "2026-12-21": [
-     "5:45 PM",
-     "6:15 PM",
-     "6:30 PM",
-     "7:15 PM",
-     "7:30 PM",
-     "7:45 PM",
-     "8:00 PM",
-     "8:15 PM",
-     "8:30 PM"
-    ],
+    "2026-12-21": [],
     "2026-12-22": [
      "5:00 PM",
      "5:30 PM",
      "5:45 PM",
-     "6:00 PM",
      "6:30 PM",
      "7:30 PM",
      "8:00 PM",
@@ -685,6 +661,8 @@
     "2026-12-23": [
      "5:15 PM",
      "5:30 PM",
+     "5:45 PM",
+     "6:00 PM",
      "7:30 PM",
      "8:00 PM",
      "8:30 PM"
@@ -693,11 +671,6 @@
     "2026-12-25": [],
     "2026-12-26": [
      "5:00 PM",
-     "5:15 PM",
-     "5:30 PM",
-     "5:45 PM",
-     "6:00 PM",
-     "6:30 PM",
      "7:30 PM",
      "8:00 PM",
      "8:30 PM",
@@ -709,7 +682,7 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "ok",
+    "2026-12-21": "none",
     "2026-12-22": "ok",
     "2026-12-23": "ok",
     "2026-12-24": "none",
@@ -718,18 +691,19 @@
     "2026-12-27": "none"
    },
    "day_notes": {
+    "2026-12-21": "sold-out",
     "2026-12-24": "sold-out",
     "2026-12-27": "closed"
    },
-   "checked_at": "2026-12-21T17:02:37-06:00",
+   "checked_at": "2026-12-21T22:25:22-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:02:37-06:00",
-    "2026-12-22": "2026-12-21T17:02:37-06:00",
-    "2026-12-23": "2026-12-21T17:02:37-06:00",
-    "2026-12-24": "2026-12-21T17:02:37-06:00",
-    "2026-12-25": "2026-12-21T17:02:37-06:00",
-    "2026-12-26": "2026-12-21T17:02:37-06:00",
-    "2026-12-27": "2026-12-21T17:02:37-06:00"
+    "2026-12-21": "2026-12-21T22:25:22-06:00",
+    "2026-12-22": "2026-12-21T22:25:22-06:00",
+    "2026-12-23": "2026-12-21T22:25:22-06:00",
+    "2026-12-24": "2026-12-21T22:25:22-06:00",
+    "2026-12-25": "2026-12-21T22:25:22-06:00",
+    "2026-12-26": "2026-12-21T22:25:22-06:00",
+    "2026-12-27": "2026-12-21T22:25:22-06:00"
    }
   },
   {
@@ -763,7 +737,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "call",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Fachini",
@@ -806,15 +780,15 @@
     "2026-12-21": "sold-out",
     "2026-12-25": "closed"
    },
-   "checked_at": "2026-12-21T17:02:50-06:00",
+   "checked_at": "2026-12-21T22:25:34-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:02:50-06:00",
-    "2026-12-22": "2026-12-21T17:02:50-06:00",
-    "2026-12-23": "2026-12-21T17:02:50-06:00",
-    "2026-12-24": "2026-12-21T17:02:50-06:00",
-    "2026-12-25": "2026-12-21T17:02:50-06:00",
-    "2026-12-26": "2026-12-21T17:02:50-06:00",
-    "2026-12-27": "2026-12-21T17:02:50-06:00"
+    "2026-12-21": "2026-12-21T22:25:34-06:00",
+    "2026-12-22": "2026-12-21T22:25:34-06:00",
+    "2026-12-23": "2026-12-21T22:25:34-06:00",
+    "2026-12-24": "2026-12-21T22:25:34-06:00",
+    "2026-12-25": "2026-12-21T22:25:34-06:00",
+    "2026-12-26": "2026-12-21T22:25:34-06:00",
+    "2026-12-27": "2026-12-21T22:25:34-06:00"
    }
   },
   {
@@ -839,15 +813,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:09:32-06:00"
+   "checked_at": "2026-12-21T22:29:02-06:00"
   },
   {
    "name": "Al Biernat's",
@@ -871,15 +845,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:10:01-06:00"
+   "checked_at": "2026-12-21T22:29:08-06:00"
   },
   {
    "name": "il Bracco",
@@ -903,15 +877,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:10:31-06:00"
+   "checked_at": "2026-12-21T22:29:16-06:00"
   },
   {
    "name": "El Molino",
@@ -935,15 +909,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:10:57-06:00"
+   "checked_at": "2026-12-21T22:29:24-06:00"
   },
   {
    "name": "The Honor Bar",
@@ -976,7 +950,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Hillstone",
@@ -1009,7 +983,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Quarter Acre",
@@ -1033,15 +1007,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:11:25-06:00"
+   "checked_at": "2026-12-21T22:29:30-06:00"
   },
   {
    "name": "Las Palmas Tex-Mex",
@@ -1083,15 +1057,15 @@
     "2026-12-25": "sold-out",
     "2026-12-26": "sold-out"
    },
-   "checked_at": "2026-12-21T17:02:56-06:00",
+   "checked_at": "2026-12-21T22:25:42-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:02:56-06:00",
-    "2026-12-22": "2026-12-21T17:02:56-06:00",
-    "2026-12-23": "2026-12-21T17:02:56-06:00",
-    "2026-12-24": "2026-12-21T17:02:56-06:00",
-    "2026-12-25": "2026-12-21T17:02:56-06:00",
-    "2026-12-26": "2026-12-21T17:02:56-06:00",
-    "2026-12-27": "2026-12-21T17:02:56-06:00"
+    "2026-12-21": "2026-12-21T22:25:42-06:00",
+    "2026-12-22": "2026-12-21T22:25:42-06:00",
+    "2026-12-23": "2026-12-21T22:25:42-06:00",
+    "2026-12-24": "2026-12-21T22:25:42-06:00",
+    "2026-12-25": "2026-12-21T22:25:42-06:00",
+    "2026-12-26": "2026-12-21T22:25:42-06:00",
+    "2026-12-27": "2026-12-21T22:25:42-06:00"
    }
   },
   {
@@ -1124,12 +1098,7 @@
     "2026-12-26": "none",
     "2026-12-27": "none"
    },
-   "day_notes": {
-    "2026-12-21": "not on calendar",
-    "2026-12-25": "not on calendar",
-    "2026-12-27": "not on calendar"
-   },
-   "checked_at": "2026-12-21T17:11:35-06:00",
+   "checked_at": "2026-12-21T22:29:37-06:00",
    "good_at": {
     "2026-12-21": "2026-12-21T17:11:35-06:00",
     "2026-12-22": "2026-12-21T17:11:35-06:00",
@@ -1138,6 +1107,15 @@
     "2026-12-25": "2026-12-21T17:11:35-06:00",
     "2026-12-26": "2026-12-21T17:11:35-06:00",
     "2026-12-27": "2026-12-21T17:11:35-06:00"
+   },
+   "day_notes": {
+    "2026-12-21": "stale: last good check 12-21 17:11",
+    "2026-12-22": "stale: last good check 12-21 17:11",
+    "2026-12-23": "stale: last good check 12-21 17:11",
+    "2026-12-24": "stale: last good check 12-21 17:11",
+    "2026-12-25": "stale: last good check 12-21 17:11",
+    "2026-12-26": "stale: last good check 12-21 17:11",
+    "2026-12-27": "stale: last good check 12-21 17:11"
    }
   },
   {
@@ -1179,15 +1157,15 @@
     "2026-12-26": "ok",
     "2026-12-27": "ok"
    },
-   "checked_at": "2026-12-21T17:04:22-06:00",
+   "checked_at": "2026-12-21T22:27:08-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:04:22-06:00",
-    "2026-12-22": "2026-12-21T17:04:22-06:00",
-    "2026-12-23": "2026-12-21T17:04:22-06:00",
-    "2026-12-24": "2026-12-21T17:04:22-06:00",
-    "2026-12-25": "2026-12-21T17:04:22-06:00",
-    "2026-12-26": "2026-12-21T17:04:22-06:00",
-    "2026-12-27": "2026-12-21T17:04:22-06:00"
+    "2026-12-21": "2026-12-21T22:27:08-06:00",
+    "2026-12-22": "2026-12-21T22:27:08-06:00",
+    "2026-12-23": "2026-12-21T22:27:08-06:00",
+    "2026-12-24": "2026-12-21T22:27:08-06:00",
+    "2026-12-25": "2026-12-21T22:27:08-06:00",
+    "2026-12-26": "2026-12-21T22:27:08-06:00",
+    "2026-12-27": "2026-12-21T22:27:08-06:00"
    }
   },
   {
@@ -1238,15 +1216,15 @@
     "2026-12-23": "sold-out",
     "2026-12-25": "sold-out"
    },
-   "checked_at": "2026-12-21T17:03:03-06:00",
+   "checked_at": "2026-12-21T22:25:51-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:03:03-06:00",
-    "2026-12-22": "2026-12-21T17:03:03-06:00",
-    "2026-12-23": "2026-12-21T17:03:03-06:00",
-    "2026-12-24": "2026-12-21T17:03:03-06:00",
-    "2026-12-25": "2026-12-21T17:03:03-06:00",
-    "2026-12-26": "2026-12-21T17:03:03-06:00",
-    "2026-12-27": "2026-12-21T17:03:03-06:00"
+    "2026-12-21": "2026-12-21T22:25:51-06:00",
+    "2026-12-22": "2026-12-21T22:25:51-06:00",
+    "2026-12-23": "2026-12-21T22:25:51-06:00",
+    "2026-12-24": "2026-12-21T22:25:51-06:00",
+    "2026-12-25": "2026-12-21T22:25:51-06:00",
+    "2026-12-26": "2026-12-21T22:25:51-06:00",
+    "2026-12-27": "2026-12-21T22:25:51-06:00"
    }
   },
   {
@@ -1262,22 +1240,7 @@
    "hood": "Park Cities",
    "notes": "Resy slug: casa-brasa. 8111 Preston Rd. Official site links Resy casa-brasa (also a separate Resy listing for its Kamilla Lounge).",
    "slots": {
-    "2026-12-21": [
-     "5:45 PM",
-     "6:30 PM",
-     "6:45 PM",
-     "7:15 PM",
-     "7:30 PM",
-     "7:45 PM",
-     "8:00 PM",
-     "8:15 PM",
-     "8:30 PM",
-     "8:45 PM",
-     "9:00 PM",
-     "9:15 PM",
-     "9:30 PM",
-     "9:45 PM"
-    ],
+    "2026-12-21": [],
     "2026-12-22": [
      "5:00 PM",
      "5:15 PM",
@@ -1376,7 +1339,7 @@
     ]
    },
    "status": {
-    "2026-12-21": "ok",
+    "2026-12-21": "none",
     "2026-12-22": "ok",
     "2026-12-23": "ok",
     "2026-12-24": "ok",
@@ -1385,17 +1348,18 @@
     "2026-12-27": "ok"
    },
    "day_notes": {
+    "2026-12-21": "sold-out",
     "2026-12-25": "closed"
    },
-   "checked_at": "2026-12-21T17:03:17-06:00",
+   "checked_at": "2026-12-21T22:26:03-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:03:17-06:00",
-    "2026-12-22": "2026-12-21T17:03:17-06:00",
-    "2026-12-23": "2026-12-21T17:03:17-06:00",
-    "2026-12-24": "2026-12-21T17:03:17-06:00",
-    "2026-12-25": "2026-12-21T17:03:17-06:00",
-    "2026-12-26": "2026-12-21T17:03:17-06:00",
-    "2026-12-27": "2026-12-21T17:03:17-06:00"
+    "2026-12-21": "2026-12-21T22:26:03-06:00",
+    "2026-12-22": "2026-12-21T22:26:03-06:00",
+    "2026-12-23": "2026-12-21T22:26:03-06:00",
+    "2026-12-24": "2026-12-21T22:26:03-06:00",
+    "2026-12-25": "2026-12-21T22:26:03-06:00",
+    "2026-12-26": "2026-12-21T22:26:03-06:00",
+    "2026-12-27": "2026-12-21T22:26:03-06:00"
    }
   },
   {
@@ -1420,15 +1384,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:11:57-06:00"
+   "checked_at": "2026-12-21T22:29:37-06:00"
   },
   {
    "name": "M\u0100BO",
@@ -1452,15 +1416,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:12:23-06:00"
+   "checked_at": "2026-12-21T22:29:42-06:00"
   },
   {
    "name": "Sushi Kozy",
@@ -1484,15 +1448,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:12:50-06:00"
+   "checked_at": "2026-12-21T22:29:47-06:00"
   },
   {
    "name": "Carbone Dallas",
@@ -1507,21 +1471,7 @@
    "hood": "Design District",
    "notes": "Resy slug: carbone-dallas. Official site links Resy carbone-dallas. Historically releases 30 days ahead at 9 AM. Some directories mention OpenTable (that's likely sister Carbone Vino, Resy 59954 / OT) - site says Resy.",
    "slots": {
-    "2026-12-21": [
-     "5:45 PM",
-     "6:00 PM",
-     "6:15 PM",
-     "7:45 PM",
-     "8:00 PM",
-     "8:15 PM",
-     "8:30 PM",
-     "8:45 PM",
-     "9:00 PM",
-     "9:15 PM",
-     "9:30 PM",
-     "9:45 PM",
-     "10:00 PM"
-    ],
+    "2026-12-21": [],
     "2026-12-22": [
      "5:00 PM",
      "5:15 PM",
@@ -1544,6 +1494,7 @@
     ],
     "2026-12-23": [
      "5:00 PM",
+     "5:15 PM",
      "8:15 PM",
      "8:30 PM",
      "8:45 PM",
@@ -1582,8 +1533,6 @@
      "5:30 PM",
      "5:45 PM",
      "6:00 PM",
-     "7:30 PM",
-     "7:45 PM",
      "8:00 PM",
      "8:15 PM",
      "8:30 PM",
@@ -1596,7 +1545,7 @@
     ]
    },
    "status": {
-    "2026-12-21": "ok",
+    "2026-12-21": "none",
     "2026-12-22": "ok",
     "2026-12-23": "ok",
     "2026-12-24": "ok",
@@ -1604,15 +1553,15 @@
     "2026-12-26": "ok",
     "2026-12-27": "ok"
    },
-   "checked_at": "2026-12-21T17:03:32-06:00",
+   "checked_at": "2026-12-21T22:26:18-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:03:32-06:00",
-    "2026-12-22": "2026-12-21T17:03:32-06:00",
-    "2026-12-23": "2026-12-21T17:03:32-06:00",
-    "2026-12-24": "2026-12-21T17:03:32-06:00",
-    "2026-12-25": "2026-12-21T17:03:32-06:00",
-    "2026-12-26": "2026-12-21T17:03:32-06:00",
-    "2026-12-27": "2026-12-21T17:03:32-06:00"
+    "2026-12-21": "2026-12-21T22:26:18-06:00",
+    "2026-12-22": "2026-12-21T22:26:18-06:00",
+    "2026-12-23": "2026-12-21T22:26:18-06:00",
+    "2026-12-24": "2026-12-21T22:26:18-06:00",
+    "2026-12-25": "2026-12-21T22:26:18-06:00",
+    "2026-12-26": "2026-12-21T22:26:18-06:00",
+    "2026-12-27": "2026-12-21T22:26:18-06:00"
    }
   },
   {
@@ -1637,15 +1586,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:13:16-06:00"
+   "checked_at": "2026-12-21T22:29:52-06:00"
   },
   {
    "name": "Ol\u014dy\u014d",
@@ -1665,6 +1614,7 @@
      "9:30 PM"
     ],
     "2026-12-23": [
+     "5:00 PM",
      "9:30 PM"
     ],
     "2026-12-24": [
@@ -1693,15 +1643,15 @@
     "2026-12-25": "closed",
     "2026-12-27": "closed"
    },
-   "checked_at": "2026-12-21T17:03:41-06:00",
+   "checked_at": "2026-12-21T22:26:28-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:03:41-06:00",
-    "2026-12-22": "2026-12-21T17:03:41-06:00",
-    "2026-12-23": "2026-12-21T17:03:41-06:00",
-    "2026-12-24": "2026-12-21T17:03:41-06:00",
-    "2026-12-25": "2026-12-21T17:03:41-06:00",
-    "2026-12-26": "2026-12-21T17:03:41-06:00",
-    "2026-12-27": "2026-12-21T17:03:41-06:00"
+    "2026-12-21": "2026-12-21T22:26:28-06:00",
+    "2026-12-22": "2026-12-21T22:26:28-06:00",
+    "2026-12-23": "2026-12-21T22:26:28-06:00",
+    "2026-12-24": "2026-12-21T22:26:28-06:00",
+    "2026-12-25": "2026-12-21T22:26:28-06:00",
+    "2026-12-26": "2026-12-21T22:26:28-06:00",
+    "2026-12-27": "2026-12-21T22:26:28-06:00"
    }
   },
   {
@@ -1726,15 +1676,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:13:44-06:00"
+   "checked_at": "2026-12-21T22:30:01-06:00"
   },
   {
    "name": "Tango Room",
@@ -1799,15 +1749,15 @@
     "2026-12-25": "sold-out",
     "2026-12-27": "closed"
    },
-   "checked_at": "2026-12-21T17:03:48-06:00",
+   "checked_at": "2026-12-21T22:26:36-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:03:48-06:00",
-    "2026-12-22": "2026-12-21T17:03:48-06:00",
-    "2026-12-23": "2026-12-21T17:03:48-06:00",
-    "2026-12-24": "2026-12-21T17:03:48-06:00",
-    "2026-12-25": "2026-12-21T17:03:48-06:00",
-    "2026-12-26": "2026-12-21T17:03:48-06:00",
-    "2026-12-27": "2026-12-21T17:03:48-06:00"
+    "2026-12-21": "2026-12-21T22:26:36-06:00",
+    "2026-12-22": "2026-12-21T22:26:36-06:00",
+    "2026-12-23": "2026-12-21T22:26:36-06:00",
+    "2026-12-24": "2026-12-21T22:26:36-06:00",
+    "2026-12-25": "2026-12-21T22:26:36-06:00",
+    "2026-12-26": "2026-12-21T22:26:36-06:00",
+    "2026-12-27": "2026-12-21T22:26:36-06:00"
    }
   },
   {
@@ -1823,15 +1773,10 @@
    "hood": "Uptown",
    "notes": "Resy slug: lions-den. Website links to Resy lions-den; Resy venue id 94984 confirmed via API.",
    "slots": {
-    "2026-12-21": [
-     "9:00 PM",
-     "9:30 PM"
-    ],
+    "2026-12-21": [],
     "2026-12-22": [
      "5:00 PM",
      "5:30 PM",
-     "6:00 PM",
-     "7:00 PM",
      "8:30 PM",
      "9:00 PM",
      "9:30 PM"
@@ -1866,7 +1811,7 @@
     ]
    },
    "status": {
-    "2026-12-21": "ok",
+    "2026-12-21": "none",
     "2026-12-22": "ok",
     "2026-12-23": "ok",
     "2026-12-24": "none",
@@ -1874,15 +1819,18 @@
     "2026-12-26": "ok",
     "2026-12-27": "ok"
    },
-   "checked_at": "2026-12-21T17:04:03-06:00",
+   "day_notes": {
+    "2026-12-21": "sold-out"
+   },
+   "checked_at": "2026-12-21T22:26:48-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:04:03-06:00",
-    "2026-12-22": "2026-12-21T17:04:03-06:00",
-    "2026-12-23": "2026-12-21T17:04:03-06:00",
-    "2026-12-24": "2026-12-21T17:04:03-06:00",
-    "2026-12-25": "2026-12-21T17:04:03-06:00",
-    "2026-12-26": "2026-12-21T17:04:03-06:00",
-    "2026-12-27": "2026-12-21T17:04:03-06:00"
+    "2026-12-21": "2026-12-21T22:26:48-06:00",
+    "2026-12-22": "2026-12-21T22:26:48-06:00",
+    "2026-12-23": "2026-12-21T22:26:48-06:00",
+    "2026-12-24": "2026-12-21T22:26:48-06:00",
+    "2026-12-25": "2026-12-21T22:26:48-06:00",
+    "2026-12-26": "2026-12-21T22:26:48-06:00",
+    "2026-12-27": "2026-12-21T22:26:48-06:00"
    }
   },
   {
@@ -1898,29 +1846,13 @@
    "hood": "Uptown",
    "notes": "Official Uchiba Dallas page links to SevenRooms slug 'uchiba' (multi-venue search with Uchi Dallas/Uchiko Plano). A Resy listing exists (id 93008, uchiba-dallas) but the site uses SevenRooms. Takes reservations and welcomes walk-ins. 2817 Maple Ave (upstairs from Uchi).",
    "slots": {
-    "2026-12-21": [
-     "6:00 PM",
-     "6:15 PM",
-     "6:30 PM",
-     "7:30 PM",
-     "7:45 PM",
-     "8:00 PM",
-     "8:15 PM",
-     "8:30 PM",
-     "8:45 PM",
-     "9:00 PM",
-     "9:15 PM",
-     "9:30 PM",
-     "9:45 PM",
-     "10:00 PM"
-    ],
+    "2026-12-21": [],
     "2026-12-22": [
-     "5:45 PM",
+     "6:00 PM",
      "6:15 PM",
      "6:30 PM",
      "6:45 PM",
      "7:15 PM",
-     "7:30 PM",
      "7:45 PM",
      "8:00 PM",
      "8:15 PM",
@@ -1995,7 +1927,7 @@
     ]
    },
    "status": {
-    "2026-12-21": "ok",
+    "2026-12-21": "none",
     "2026-12-22": "ok",
     "2026-12-23": "ok",
     "2026-12-24": "none",
@@ -2003,15 +1935,15 @@
     "2026-12-26": "ok",
     "2026-12-27": "ok"
    },
-   "checked_at": "2026-12-21T17:04:29-06:00",
+   "checked_at": "2026-12-21T22:27:16-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:04:29-06:00",
-    "2026-12-22": "2026-12-21T17:04:29-06:00",
-    "2026-12-23": "2026-12-21T17:04:29-06:00",
-    "2026-12-24": "2026-12-21T17:04:29-06:00",
-    "2026-12-25": "2026-12-21T17:04:29-06:00",
-    "2026-12-26": "2026-12-21T17:04:29-06:00",
-    "2026-12-27": "2026-12-21T17:04:29-06:00"
+    "2026-12-21": "2026-12-21T22:27:16-06:00",
+    "2026-12-22": "2026-12-21T22:27:16-06:00",
+    "2026-12-23": "2026-12-21T22:27:16-06:00",
+    "2026-12-24": "2026-12-21T22:27:16-06:00",
+    "2026-12-25": "2026-12-21T22:27:16-06:00",
+    "2026-12-26": "2026-12-21T22:27:16-06:00",
+    "2026-12-27": "2026-12-21T22:27:16-06:00"
    }
   },
   {
@@ -2045,7 +1977,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Namo",
@@ -2069,15 +2001,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:14:12-06:00"
+   "checked_at": "2026-12-21T22:30:07-06:00"
   },
   {
    "name": "Koryo Korean BBQ",
@@ -2110,7 +2042,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Nick & Sam's",
@@ -2134,15 +2066,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:14:40-06:00"
+   "checked_at": "2026-12-21T22:30:13-06:00"
   },
   {
    "name": "Yujo",
@@ -2166,15 +2098,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:15:10-06:00"
+   "checked_at": "2026-12-21T22:30:17-06:00"
   },
   {
    "name": "Bar Colette",
@@ -2198,15 +2130,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:15:38-06:00"
+   "checked_at": "2026-12-21T22:30:23-06:00"
   },
   {
    "name": "Vintage Wine Bar",
@@ -2239,7 +2171,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "unknown platform",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Ayahuasca Cantina",
@@ -2279,7 +2211,6 @@
     "2026-12-25": [],
     "2026-12-26": [
      "5:00 PM",
-     "6:00 PM",
      "6:30 PM",
      "7:00 PM",
      "7:30 PM",
@@ -2307,15 +2238,15 @@
     "2026-12-25": "sold-out",
     "2026-12-27": "sold-out"
    },
-   "checked_at": "2026-12-21T17:04:09-06:00",
+   "checked_at": "2026-12-21T22:26:54-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:04:09-06:00",
-    "2026-12-22": "2026-12-21T17:04:09-06:00",
-    "2026-12-23": "2026-12-21T17:04:09-06:00",
-    "2026-12-24": "2026-12-21T17:04:09-06:00",
-    "2026-12-25": "2026-12-21T17:04:09-06:00",
-    "2026-12-26": "2026-12-21T17:04:09-06:00",
-    "2026-12-27": "2026-12-21T17:04:09-06:00"
+    "2026-12-21": "2026-12-21T22:26:54-06:00",
+    "2026-12-22": "2026-12-21T22:26:54-06:00",
+    "2026-12-23": "2026-12-21T22:26:54-06:00",
+    "2026-12-24": "2026-12-21T22:26:54-06:00",
+    "2026-12-25": "2026-12-21T22:26:54-06:00",
+    "2026-12-26": "2026-12-21T22:26:54-06:00",
+    "2026-12-27": "2026-12-21T22:26:54-06:00"
    }
   },
   {
@@ -2349,7 +2280,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Marlowe Lounge",
@@ -2371,6 +2302,7 @@
      "6:15 PM",
      "6:30 PM",
      "6:45 PM",
+     "7:00 PM",
      "7:15 PM",
      "7:30 PM",
      "7:45 PM",
@@ -2381,7 +2313,10 @@
     "2026-12-25": [
      "8:00 PM"
     ],
-    "2026-12-26": [],
+    "2026-12-26": [
+     "7:15 PM",
+     "7:45 PM"
+    ],
     "2026-12-27": []
    },
    "status": {
@@ -2390,18 +2325,18 @@
     "2026-12-23": "ok",
     "2026-12-24": "none",
     "2026-12-25": "ok",
-    "2026-12-26": "none",
+    "2026-12-26": "ok",
     "2026-12-27": "none"
    },
-   "checked_at": "2026-12-21T17:04:35-06:00",
+   "checked_at": "2026-12-21T22:27:22-06:00",
    "good_at": {
-    "2026-12-21": "2026-12-21T17:04:35-06:00",
-    "2026-12-22": "2026-12-21T17:04:35-06:00",
-    "2026-12-23": "2026-12-21T17:04:35-06:00",
-    "2026-12-24": "2026-12-21T17:04:35-06:00",
-    "2026-12-25": "2026-12-21T17:04:35-06:00",
-    "2026-12-26": "2026-12-21T17:04:35-06:00",
-    "2026-12-27": "2026-12-21T17:04:35-06:00"
+    "2026-12-21": "2026-12-21T22:27:22-06:00",
+    "2026-12-22": "2026-12-21T22:27:22-06:00",
+    "2026-12-23": "2026-12-21T22:27:22-06:00",
+    "2026-12-24": "2026-12-21T22:27:22-06:00",
+    "2026-12-25": "2026-12-21T22:27:22-06:00",
+    "2026-12-26": "2026-12-21T22:27:22-06:00",
+    "2026-12-27": "2026-12-21T22:27:22-06:00"
    }
   },
   {
@@ -2435,7 +2370,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Mike's Gemini Twin Lounge",
@@ -2468,7 +2403,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "The Mansion Bar",
@@ -2501,7 +2436,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "call",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Apothecary",
@@ -2621,12 +2556,7 @@
     "2026-12-26": "ok",
     "2026-12-27": "ok"
    },
-   "day_notes": {
-    "2026-12-21": "not on calendar",
-    "2026-12-24": "not on calendar",
-    "2026-12-25": "not on calendar"
-   },
-   "checked_at": "2026-12-21T17:15:49-06:00",
+   "checked_at": "2026-12-21T22:30:32-06:00",
    "good_at": {
     "2026-12-21": "2026-12-21T17:15:49-06:00",
     "2026-12-22": "2026-12-21T17:15:49-06:00",
@@ -2635,6 +2565,15 @@
     "2026-12-25": "2026-12-21T17:15:49-06:00",
     "2026-12-26": "2026-12-21T17:15:49-06:00",
     "2026-12-27": "2026-12-21T17:15:49-06:00"
+   },
+   "day_notes": {
+    "2026-12-21": "stale: last good check 12-21 17:15",
+    "2026-12-22": "stale: last good check 12-21 17:15",
+    "2026-12-23": "stale: last good check 12-21 17:15",
+    "2026-12-24": "stale: last good check 12-21 17:15",
+    "2026-12-25": "stale: last good check 12-21 17:15",
+    "2026-12-26": "stale: last good check 12-21 17:15",
+    "2026-12-27": "stale: last good check 12-21 17:15"
    }
   },
   {
@@ -2668,7 +2607,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Lounge Here",
@@ -2701,7 +2640,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "call",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "SILO",
@@ -2734,7 +2673,7 @@
     "2026-12-27": "skipped"
    },
    "skip_reason": "walk-in",
-   "checked_at": "2026-12-21T17:04:35-06:00"
+   "checked_at": "2026-12-21T22:27:22-06:00"
   },
   {
    "name": "Clifton Club Bar & Lounge",
@@ -2758,15 +2697,15 @@
     "2026-12-27": []
    },
    "status": {
-    "2026-12-21": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-22": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-23": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-24": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-25": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-26": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded.",
-    "2026-12-27": "error:TimeoutError:Page.wait_for_function: Timeout 20000ms exceeded."
+    "2026-12-21": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-22": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-23": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-24": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-25": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-26": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed",
+    "2026-12-27": "error:TargetClosedError:BrowserContext.new_page: Target page, context or browser has been closed"
    },
-   "checked_at": "2026-12-21T17:16:11-06:00"
+   "checked_at": "2026-12-21T22:30:32-06:00"
   }
  ]
 }
